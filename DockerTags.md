@@ -6,7 +6,7 @@ The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in 
 
 Other GitHub source tags, if available, can be selected in the **Branch** selection box.
 ____
-The following table shows the relationship between the current **Docker Tag** _names_ and **debian-base-gui** _tags_:  
+The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **eclipse** version, and **php** version:  
 
 <table>
   <thead>
