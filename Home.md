@@ -6,21 +6,24 @@ ____
 <table>
   <thead>
     <tr>
-      <th>&nbsp;</th>
+      <th>Release</th>
       <th>Label</th>
       <th>Version</th>
       <th>Date</th>
     </tr>
+    <tr>
+      <th colspan=4>&nbsp;</th>
+    </tr>
   </thead>
   <tbody>
     <tr>
-      <td>New Version</td>
+      <td><b>Latest</b></td>
       <td>latest</td>
       <td>1.0.0</td>
       <td>2018-04-10</td>
     </tr>
     <tr>
-      <td>Stable Version</td>
+      <td><b>Stable</b></td>
       <td>&nbsp;</td>
       <td>1.0.0</td>
       <td>2018-04-10</td>
