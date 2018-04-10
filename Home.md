@@ -1,6 +1,6 @@
 ## ewsdocker/debian-eclipse-php
 
-__Eclipse PDT (PHP Development) with PHP 5.6 in a Debian image.__
+__Eclipse PDT (Php Development) with Php 5.6 in a Debian image.__
 ____
 ### Latest and Stable Versions.  
 <table>
@@ -24,7 +24,7 @@ ____
     </tr>
     <tr>
       <td><b>Stable</b></td>
-      <td>&nbsp;</td>
+      <td>1.0.0</td>
       <td>1.0.0</td>
       <td>2018-04-10</td>
     </tr>
