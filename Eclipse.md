@@ -1,7 +1,7 @@
 ## Eclipse for Php
 
 ### Eclipse-Oxygen
-The latest eclipse-php-oxygen release is loaded and installed from the [**Eclipse** Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/) (mirror):
+The latest **eclipse-php-oxygen** release is loaded and installed from the [**Eclipse** Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/) (mirror):
 
     cd /usr/local/share
     wget -q http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/oxygen/3a/eclipse-php-oxygen-3a-linux-gtk-x86_64.tar.gz 
