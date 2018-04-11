@@ -45,6 +45,9 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>eclipse-php-oxygen-2</td>
       <td>5.6.35</td>
     </tr>
+    <tr>
+      <td colspan=5>&nbsp;</td>
+    </tr>
   </tbody>
 </table>  
 
