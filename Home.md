@@ -11,19 +11,28 @@ ____
       <th>Version</th>
       <th>Date</th>
     </tr>
-    <tr>
-      <th colspan=4>&nbsp;</th>
-    </tr>
   </thead>
   <tbody>
     <tr>
+      <td colspan=4>&nbsp;</td>
+    </tr>
+    <tr>
       <td><b>Latest</b></td>
       <td>latest</td>
-      <td>1.0.0</td>
+      <td>1.0.1</td>
       <td>2018-04-10</td>
     </tr>
     <tr>
       <td><b>Stable</b></td>
+      <td>1.0.0</td>
+      <td>1.0.0</td>
+      <td>2018-04-10</td>
+    </tr>
+    <tr>
+      <td colspan=4>&nbsp;</td>
+    </tr>
+    <tr>
+      <td><b>1.0.0</b></td>
       <td>1.0.0</td>
       <td>1.0.0</td>
       <td>2018-04-10</td>
