@@ -21,9 +21,27 @@ The following command will install the **debian-eclipse-php.run** and **debian-e
 
 After the above command completes, the "run" scripts will be found in the user's **~/bin** directory.  
 ____  
-+  #### debian-eclipse-php.run
+#### debian-eclipse-php.run  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v ${HOME}/.config/eclipse:/root \
+               -v ${HOME}/docker:/workspace \
+               -v /media/dev-2018/git:/source \
+               --name=debian-eclipse-php \
+           ewsdocker/debian-eclipse-php:latest  
 
 ____  
-+  #### debian-eclipse-php2.run
+#### debian-eclipse-php2.run   
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v ${HOME}/.config/eclipse:/root \
+               -v /media/dev-2018/docker:/workspace \
+               -v /media/sf_Software:/source \
+               --name=debian-eclipse-php \
+            ewsdocker/debian-eclipse-php:latest  
 
 ____  
