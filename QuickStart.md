@@ -66,4 +66,6 @@ In order for the timestamp on new/modified files to be consistent with the docke
 
 ____  
 #### Mapping docker host resources to the docker container
+The following is a list of exposed volumes and the intended use:
+
 
