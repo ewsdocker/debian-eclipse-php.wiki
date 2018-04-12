@@ -21,9 +21,9 @@ The following command will install the **debian-eclipse-php.run** and **debian-e
 
 After the above command completes, the "run" scripts will be found in the user's **~/bin** directory.  
 ____  
-#### debian-eclipse-php.run
+  #### debian-eclipse-php.run
 
 ____  
-#### debian-eclipse-php2.run
+  #### debian-eclipse-php2.run
 
 ____  
