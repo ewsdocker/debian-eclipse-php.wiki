@@ -1,0 +1,18 @@
+## Quick Start
+
+The information on this page has been tailored to get the **ewsdocker/debian-eclipse-php** container built as simply as possible in order to begin using eclipse quicker.  
+
+____  
+### Downloading ewsdocker/debian-eclipse-php (optional)
+Although downloading the **ewsdocer/debian-eclipse-php** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+
+    docker pull ewsdocker/debian-eclipse-php
+
+will download the **latest** version to the docker _host_.  The following command
+
+    docker pull ewsdocker/debian-eclipse-php:1.0.2  
+
+will download the **1.0.2** version of the docker _image_.  
+____  
+
+____  
