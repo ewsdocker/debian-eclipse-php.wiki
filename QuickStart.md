@@ -74,13 +74,13 @@ The following is a list of exposed volumes and the intended use:
   </tr>
   <tr>
     <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/workspace</b> directory to the <b>workspace</b> directory on the host.
-      <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      Maps the container's <b>/workspace</b> directory to the <b>workspace</b> directory on the host.
+      <br><hr>
+      For example,
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/workspace</b> dirctory to the user's <b>~/workspace</b> directory.
+      will map the container's <b>/workspace</b> dirctory to the user's <b>~/workspace</b> directory.
       <br>
       &nbsp;
       <br>
@@ -91,13 +91,13 @@ The following is a list of exposed volumes and the intended use:
   </tr>
   <tr>
     <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
-      <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
+      <br><hr>
+      For example,
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
+      will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
       <br>
       &nbsp;
       <br>
@@ -108,13 +108,14 @@ The following is a list of exposed volumes and the intended use:
   </tr>
   <tr>
     <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;A user-defined directory that maps the container's <b>/library</b> directory to a directory on the host.
+      A user-defined directory that maps the container's <b>/library</b> directory to a directory on the host.
       <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      <hr>
+      For example,
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/library</b> dirctory to the host's <b>/usr/local/share/library</b> directory.
+      will map the container's <b>/library</b> dirctory to the host's <b>/usr/local/share/library</b> directory.
       <br>
       &nbsp;
       <br>
@@ -125,13 +126,13 @@ The following is a list of exposed volumes and the intended use:
   </tr>
   <tr>
     <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;A user-defined directory that maps the <b>/source</b> directory on the docker container to a directory on the docker host.
-      <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      A user-defined directory that maps the <b>/source</b> directory on the docker container to a directory on the docker host.<br>
+      <hr>
+      For example,
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;will map the <b>/source</b> dirctory on the docker container to the <b>/media/dev-2018/ewsdocker</b> directory on the docker host.
+      will map the <b>/source</b> dirctory on the docker container to the <b>/media/dev-2018/ewsdocker</b> directory on the docker host.
       <br>
       &nbsp;
       <br>
