@@ -53,5 +53,17 @@ The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/de
 
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
+#### Persistence and Timestamps
+In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
+    -v ${HOME}/.config/eclipse:/root  
+
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
+
+In order for the timestamp on new/modified files to be consistent with the docker _host_, it is necessary to map the timestamp configuration file in the docker _container_ to that in the docker _host_.  This can be accomplished as follows:
+
+    -v /etc/localtime:/etc/localtime:ro  
+
+____  
+#### Mapping docker host resources to the docker container
 
