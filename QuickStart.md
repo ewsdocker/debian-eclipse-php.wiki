@@ -14,5 +14,16 @@ will download the **latest** version to the docker _host_.  The following comman
 
 will download the **1.0.2** version of the docker _image_.  
 ____  
+### Installing the "Run" scripts
+The following command will install the **debian-eclipse-php.run** and **debian-eclipse-php2.run** scripts into the designated **/userbin** folder on the docker host:
+
+    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-eclipse-php /usr/local/bin/setup
+
+After the above command completes, the "run" scripts will be found in the user's **~/bin** directory.  
+____  
+#### debian-eclipse-php.run
+
+____  
+#### debian-eclipse-php2.run
 
 ____  
