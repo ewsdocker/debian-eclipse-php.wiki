@@ -21,11 +21,27 @@ The following command will install the **debian-eclipse-php.run** and **debian-e
 
 After the above command completes, the "run" scripts will be found in the user's **~/bin** directory.  
 ____  
-#### debian-eclipse-php.run  
+### About the X11 Server / GUI Stack
+The **ewsdocker/debian-eclipse-php** image is build on the **EarthWalkSoftware/debian-base-gui** docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack configuration is configured in the _docker run_ command as follows:
+
     docker run -e DISPLAY=unix${DISPLAY} \
-               -v /etc/localtime:/etc/localtime:ro \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+
+Since these options are the same for all containers, they should probably be the first options in every docker run command.
+____  
+#### debian-eclipse-php.run  
+
+If the /userbin assignment is to use ${HOME}/bin, as shown in the example above, the debian-eclipse-php.run script can be started with  
+
+    ~/bin/debian-eclips-php.run
+
+The script is a sample and should be modified for personal use.
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/.config/eclipse:/root \
                -v ${HOME}/docker:/workspace \
                -v /media/dev-2018/git:/source \
