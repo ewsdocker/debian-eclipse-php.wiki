@@ -45,7 +45,7 @@ The script is a sample and should be modified for personal use.  Refer to the di
 
 ____  
 #### About the X11 Server / GUI Stack
-The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack configuration is configured in the _docker run_ command as follows:
+The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
 
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
