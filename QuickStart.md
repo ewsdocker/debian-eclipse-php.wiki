@@ -68,76 +68,86 @@ ____
 #### Mapping docker host resources to the docker container
 The following is a list of exposed volumes and the intended use:
 
+____  
+
 <table>
   <tr>
     <td ><b>/workspace</b></td>
+    <td>
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
+    </td>
   </tr>
   <tr>
-    <td>
-      Maps the container's <b>/workspace</b> directory to the <b>workspace</b> directory on the host.
-      <br><hr>
+    <td colspan=2>
       For example,
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
       <br><br>
-      will map the container's <b>/workspace</b> dirctory to the user's <b>~/workspace</b> directory.
-      <br>
-      &nbsp;
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td ><b>/userbin</b></td>
-  </tr>
-  <tr>
-    <td>
-      Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
-      <br><hr>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
-      <br><br>
-      will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
-      <br>
-      &nbsp;
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td ><b>/library</b></td>
-  </tr>
-  <tr>
-    <td>
-      A user-defined directory that maps the container's <b>/library</b> directory to a directory on the host.
-      <br>
-      <hr>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
-      <br><br>
-      will map the container's <b>/library</b> dirctory to the host's <b>/usr/local/share/library</b> directory.
-      <br>
-      &nbsp;
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td ><b>/source</b></td>
-  </tr>
-  <tr>
-    <td>
-      A user-defined directory that maps the <b>/source</b> directory on the docker container to a directory on the docker host.<br>
-      <hr>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
-      <br><br>
-      will map the <b>/source</b> dirctory on the docker container to the <b>/media/dev-2018/ewsdocker</b> directory on the docker host.
-      <br>
-      &nbsp;
-      <br>
+      will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
 </table>  
 
 ____  
+
+<table>
+  <tr>
+    <td ><b>/userbin</b></td>
+    <td>
+      Maps the <b>/userbin</b> directory on the docker <i>container</i> to the <b>bin</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      <br><br>
+      will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+</table>  
+
+____  
+
+<table>
+  <tr>
+    <td ><b>/library</b></td>
+    <td>
+      A user-defined directory that maps the <b>/library</b> directory on the docker <i>container</i> to a directory on the docker <i>host<i>.
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
+      <br><br>
+      will map the <b>/library</b> directory on the docker <i>container</i> to the <b>/usr/local/share/library</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+</table>  
+
+____  
+
+<table>
+  <tr>
+    <td ><b>/source</b></td>
+    <td>
+      A user-defined directory that maps the <b>/source</b> directory on the docker <i>container</i> to a directory on the docker <i>host</i>.<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
+      <br><br>
+      will map the <b>/source</b> dirctory on the docker <i>container</i> to the <b>/media/dev-2018/ewsdocker</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+</table>  
+
+____  
+
