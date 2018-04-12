@@ -104,29 +104,39 @@ The following is a list of exposed volumes and the intended use:
     </td>
   </tr>
   <tr>
-    <td ><b>/userbin</b></td>
+    <td ><b>/library</b></td>
   </tr>
   <tr>
     <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
+      &nbsp;&nbsp;&nbsp;&nbsp;A user-defined directory that maps the container's <b>/library</b> directory to a directory on the host.
       <br>
       &nbsp;&nbsp;&nbsp;&nbsp;For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
+      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/library</b> dirctory to the host's <b>/usr/local/share/library</b> directory.
       <br>
       &nbsp;
       <br>
     </td>
   </tr>
-</table>
+  <tr>
+    <td ><b>/source</b></td>
+  </tr>
+  <tr>
+    <td>
+      &nbsp;&nbsp;&nbsp;&nbsp;A user-defined directory that maps the <b>/source</b> directory on the docker container to a directory on the docker host.
+      <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;will map the <b>/source</b> dirctory on the docker container to the <b>/media/dev-2018/ewsdocker</b> directory on the docker host.
+      <br>
+      &nbsp;
+      <br>
+    </td>
+  </tr>
+</table>  
 
-
-<dl>
-  <dt>library</dt>
-    <dd>Maps the internal <b>/library</b> to the external (docker host) <b>user-defined</b> <i>library</i> location</dd>
-  <dt>source</dt>
-    <dd>Maps the internal <b>/source</b> to the external (docker host) <b>user-defined</b> <i>source</i> location</dd>
-</dl>  
-
+____  
