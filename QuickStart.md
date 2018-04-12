@@ -1,6 +1,6 @@
 ## Quick Start
 
-The information on this page has been tailored to get the **ewsdocker/debian-eclipse-php** container built as simply as possible in order to begin using eclipse quicker.  
+The information on this page has been tailored to get the **ewsdocker/debian-eclipse-php** container built as simply as possible.  
 
 ____  
 ### Downloading ewsdocker/debian-eclipse-php (optional)
@@ -14,12 +14,12 @@ will download the **latest** version to the docker _host_.  The following comman
 
 will download the **1.0.2** version of the docker _image_.  
 ____  
-### Installing the "Run" scripts
-The following command will install the **debian-eclipse-php.run** and **debian-eclipse-php2.run** scripts into the designated **/userbin** folder on the docker host:
+### Installing the _Run_ script
+The following command will install the **debian-eclipse-php.run** script into the designated **/userbin** folder on the docker host:
 
     docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-eclipse-php /usr/local/bin/setup
 
-After the above command completes, the "run" scripts will be found in the user's **~/bin** directory.  
+After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
 ____  
 #### debian-eclipse-php.run  
 
@@ -44,28 +44,7 @@ The script is a sample and should be modified for personal use.  Refer to the di
            ewsdocker/debian-eclipse-php:latest  
 
 ____  
-#### About the X11 Server / GUI Stack
-The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
-
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-
-Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
-____  
-#### Persistence and Timestamps
-In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
-
-    -v ${HOME}/.config/eclipse:/root  
-
-Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
-
-In order for the timestamp on new/modified files to be consistent with the docker _host_, it is necessary to map the timestamp configuration file in the docker _container_ to that in the docker _host_.  This can be accomplished as follows:
-
-    -v /etc/localtime:/etc/localtime:ro  
-
-____  
-#### Mapping docker host resources to the docker container
+### Mapping docker host resources to the docker container
 The following is a list of exposed volumes and the intended use:
 
 ____  
@@ -148,6 +127,27 @@ ____
     </td>
   </tr>
 </table>  
+
+____  
+### About the X11 Server / GUI Stack
+The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+
+Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
+____  
+### Persistence and Timestamps
+In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
+
+    -v ${HOME}/.config/eclipse:/root  
+
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
+
+In order for the timestamp on new/modified files to be consistent with the docker _host_, it is necessary to map the timestamp configuration file in the docker _container_ to that in the docker _host_.  This can be accomplished as follows:
+
+    -v /etc/localtime:/etc/localtime:ro  
 
 ____  
 
