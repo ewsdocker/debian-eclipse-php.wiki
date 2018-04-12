@@ -68,11 +68,62 @@ ____
 #### Mapping docker host resources to the docker container
 The following is a list of exposed volumes and the intended use:
 
+<table>
+  <tr>
+    <td ><b>/workspace</b></td>
+  </tr>
+  <tr>
+    <td>
+      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/workspace</b> directory to the <b>workspace</b> directory on the host.
+      <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/workspace</b> dirctory to the user's <b>~/workspace</b> directory.
+      <br>
+      &nbsp;
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td ><b>/userbin</b></td>
+  </tr>
+  <tr>
+    <td>
+      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
+      <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
+      <br>
+      &nbsp;
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td ><b>/userbin</b></td>
+  </tr>
+  <tr>
+    <td>
+      &nbsp;&nbsp;&nbsp;&nbsp;Maps the container's <b>/userbin</b> directory to the <b>bin</b> directory on the host.
+      <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;will map the container's <b>/userbin</b> dirctory to the user's <b>~/bin</b> directory.
+      <br>
+      &nbsp;
+      <br>
+    </td>
+  </tr>
+</table>
+
+
 <dl>
-  <dt>workspace</dt>
-    <dd>Maps the internal <b>/workspace</b> to the external (docker host) <b>eclipse-defined</b> <i>workspace</i> location</dd>
-  <dt>userbin</dt>
-    <dd>Maps the internal <b>/userbin</b> to the external (docker host) <b>container-defined</b> <i>bin</i> directory location</dd>
   <dt>library</dt>
     <dd>Maps the internal <b>/library</b> to the external (docker host) <b>user-defined</b> <i>library</i> location</dd>
   <dt>source</dt>
