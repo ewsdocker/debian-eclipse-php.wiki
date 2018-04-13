@@ -32,10 +32,16 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>1.0.1</b></td>
-      <td>1.0.1</td>
-      <td>1.0.1</td>
-      <td>2018-04-10</td>
+      <td><b>Latest</b></td>
+      <td>latest</td>
+      <td>1.0.3</td>
+      <td>2018-04-13</td>
+    </tr>
+    <tr>
+      <td><b>1.0.2</b></td>
+      <td>1.0.2</td>
+      <td>1.0.2</td>
+      <td>2018-04-12</td>
     </tr>
     <tr>
       <td><b>1.0.0</b></td>
