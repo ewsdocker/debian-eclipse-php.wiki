@@ -16,4 +16,4 @@ To do this,
 
 ____  
 #### HINT
-To make it easier to move files between the docker _host_ and the docker _container_ an additional folder, such as <b>/source</b> or <b>/library</b>, should be set up as an interface to the docker _host_ file system.  Refer to the Wiki page for information about creating the volume.  
+To make it easier to move files between the docker _host_ and the docker _container_ an additional folder, such as <b>/source</b> or <b>/library</b>, should be set up as an interface to the docker _host_ file system.  Refer to the [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart) Wiki page for information about creating this mapping.  
