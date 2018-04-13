@@ -129,15 +129,6 @@ ____
 </table>  
 
 ____  
-### About the X11 Server / GUI Stack
-The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
-
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-
-Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
-____  
 ### Persistence
 In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
@@ -146,10 +137,19 @@ In order to persist the Eclipse application state, a location on the docker _hos
 Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
 ### Timestamps
-To timestamp on new and modified files to remain synchronized with the docker _host_, it is necessary to map the timestamp configuration file in the docker _container_ to that in the docker _host_.  This can be accomplished as follows:
+It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
 
     -v /etc/localtime:/etc/localtime:ro  
 
+____  
+### About the X11 Server / GUI Stack
+The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+
+Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
 
 [Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Php 5.6](https://github.com/ewsdocker/debian-eclipse-php/wiki/Php-5.6)  
