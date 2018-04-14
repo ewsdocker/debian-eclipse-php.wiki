@@ -16,9 +16,9 @@ To do this,
 
 ____  
 ### Persisting Container Modifications
-The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container.  Performing a **docker commit** command on the running container will save the container configuration in a new docker image.
+The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
 
-Refer to the [Docker Commit - Commit a container](https://docs.docker.com/engine/reference/commandline/commit/#commit-a-container) example at [Docker Docs](https://docs.docker.com/).
+Performing a **docker commit** command on the running container will save the container configuration in a new docker image.  Refer to the [Docker Commit - Commit a container](https://docs.docker.com/engine/reference/commandline/commit/#commit-a-container) example at [Docker Docs](https://docs.docker.com/).
 
 ____  
 #### HINT
