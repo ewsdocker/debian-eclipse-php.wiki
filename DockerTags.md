@@ -9,8 +9,8 @@ The following table shows the relationship between the **tag** name, **branch** 
     </tr>
     <tr>
       <th>Label</th>
-      <th>Docker Tag</th>
-      <th>GitHub Bramch</th>
+      <th>Docker</th>
+      <th>GitHubh</th>
       <th>debian-base-gui</th>
       <th>Eclipse</th>
       <th>Php</th>
