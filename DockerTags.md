@@ -8,75 +8,92 @@ The following table shows the relationship between the **tag** name, **branch** 
       <th colspan=5>Tags</th>
     </tr>
     <tr>
-      <th>docker</th>
-      <th>github</th>
-      <th>debian</th>
-      <th>eclipse</th>
-      <th>php</th>
+      <th>Label</th>
+      <th>Docker Tag</th>
+      <th>GitHub Bramch</th>
+      <th>debian-base-gui</th>
+      <th>Eclipse</th>
+      <th>Php</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>latest</td>
+      <td>1.1.2</td>
+      <td>1.1.2</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>3.0.4</td>
+      <td>eclipse-php-oxygen-3a</td>
+      <td>5.6.35</td>
+    </tr>
+    <tr>
+      <td>edge</td>
+      <td>1.1.2</td>
+      <td>master</td>
+      <td>3.0.4</td>
+      <td>eclipse-php-oxygen-3a</td>
+      <td>5.6.35</td>
+    </tr>
+    <tr>
+      <td>latest</td>
+      <td>1.1.0</td>
+      <td>master</td>
+      <td>3.0.4</td>
       <td>eclipse-php-oxygen-3a</td>
       <td>5.6.35</td>
     </tr>
     <tr>
       <td>1.1.0</td>
+      <td>1.1.0</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>3.0.4</td>
       <td>eclipse-php-oxygen-3a</td>
       <td>5.6.35</td>
     </tr>
     <tr>
-      <td colspan=5>&nbsp;</td>
+      <td colspan=6>&nbsp;</td>
     </tr>
     <tr>
-      <td>1.0.5</td>
+      <td>1.0.4</td>
+      <td>1.0.4</td>
       <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>stable</td>
-      <td>master</td>
-      <td>9.4</td>
+      <td>2.1.1</td>
       <td>eclipse-php-oxygen-3a</td>
       <td>5.6.35</td>
     </tr>
     <tr>
       <td>1.0.3</td>
+      <td>1.0.3</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>2.1.1</td>
       <td>eclipse-php-oxygen-3a</td>
       <td>5.6.35</td>
     </tr>
     <tr>
       <td>1.0.2</td>
+      <td>1.0.2</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>2.1.1</td>
       <td>eclipse-php-oxygen-3a</td>
       <td>5.6.35</td>
     </tr>
     <tr>
       <td>1.0.1</td>
+      <td>1.0.1</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>2.1.1</td>
       <td>eclipse-php-oxygen-3</td>
       <td>5.6.35</td>
     </tr>
     <tr>
       <td>1.0.0</td>
+      <td>1.0.0</td>
       <td>master</td>
-      <td>9.4</td>
+      <td>2.1.0</td>
       <td>eclipse-php-oxygen-2</td>
       <td>5.6.35</td>
     </tr>
     <tr>
-      <td colspan=5>&nbsp;</td>
+      <td colspan=6>&nbsp;</td>
     </tr>
   </tbody>
 </table>  
