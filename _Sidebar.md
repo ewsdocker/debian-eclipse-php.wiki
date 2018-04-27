@@ -9,5 +9,5 @@ ____
 [GitHub Source](https://github.com/ewsdocker/debian-eclipse-php)  
 [Docker Image](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/)  
 ____  
-
+[GPL v. 3 License](https://github.com/ewsdocker/debian-eclipse-php/wiki/License)  
 

@@ -19,8 +19,8 @@ ____
     <tr>
       <td><b>Edge</b></td>
       <td>edge</td>
-      <td>1.1.2</td>
-      <td>2018-04-24</td>
+      <td>1.1.3</td>
+      <td>2018-04-27</td>
     </tr>
     <tr>
       <td><b>Latest</b></td>

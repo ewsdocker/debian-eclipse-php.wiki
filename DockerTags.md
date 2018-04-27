@@ -18,8 +18,8 @@ The following table shows the relationship between the **tag** name, **branch** 
   </thead>
   <tbody>
     <tr>
-      <td>1.1.2</td>
-      <td>1.1.2</td>
+      <td>1.1.3</td>
+      <td>1.1.3</td>
       <td>master</td>
       <td>3.0.4</td>
       <td>eclipse-php-oxygen-3a</td>
@@ -27,6 +27,13 @@ The following table shows the relationship between the **tag** name, **branch** 
     </tr>
     <tr>
       <td>edge</td>
+      <td>1.1.3</td>
+      <td>master</td>
+      <td>3.0.4</td>
+      <td>eclipse-php-oxygen-3a</td>
+      <td>5.6.35</td>
+    </tr>
+      <td>1.1.2</td>
       <td>1.1.2</td>
       <td>master</td>
       <td>3.0.4</td>

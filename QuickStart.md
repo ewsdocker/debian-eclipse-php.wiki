@@ -10,22 +10,31 @@ Although downloading the **ewsdocer/debian-eclipse-php** docker _image_ to the l
 
 will download the **latest** version to the docker _host_.  The following command
 
-    docker pull ewsdocker/debian-eclipse-php:1.0.2  
+    docker pull ewsdocker/debian-eclipse-php:1.1.3  
 
-will download the **1.0.2** version of the docker _image_.  
+will download the **1.1.3** version of the docker _image_, and the command  
+  
+      docker pull ewsdocker/debian-eclipse-php:edge  
+  
+will download the **edge** version to the docker _host_.  
+
 ____  
 ### Installing the _Run_ script
 The following command will install the **debian-eclipse-php.run** script into the designated **/userbin** folder on the docker host:
 
-    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-eclipse-php /usr/local/bin/setup
+    docker run --rm \
+               --mount type=bind,source=${HOME}/bin,target=/userbin ewsdocker/debian-eclipse-php \
+               --mount type=bind,source=${HOME}/.config/docker/eclipse/php,target=/root \
+           /usr/local/bin/setup  
 
-After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
+
+After the above command completes, the **run** script will be found in the user's **~/bin** directory. And, beginning with _version 1.1.3_, the Eclipse icon, **icon.xpm**, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder on the docker _host_. 
 ____  
 #### debian-eclipse-php.run  
 
 Assuming that the following volume definition 
 
-    -v ${HOME}/bin:/userbin  
+    --mount type=bind,source=${HOME}/bin,target=/userbin  
 
 as shown in the example above, the debian-eclipse-php.run script can be started with  
 
@@ -34,24 +43,24 @@ as shown in the example above, the debian-eclipse-php.run script can be started 
 The script is a sample and should be modified for personal use.  Refer to the discussion below.
 
     docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/.config/eclipse:/root \
-               -v ${HOME}/docker:/workspace \
-               -v /media/dev-2018/git:/source \
+               --mount type=bind,source=/tmp/.X11-unix,target=/tmp/.X11-unix \
+               --mount type=bind,source=${HOME}/.Xauthority,target=${HOME}/.Xauthority \
+               --mount type=bind,source=/etc/localtime,target=/etc/localtime,readonly \
+               --mount type=bind,source=${HOME}/.config/docker/eclipse/php,target=/root \
+               --mount type=bind,source=/media/dev-2018/git/ewsdocker,target=/project \
+               --mount type=bind,source=/media/dev-2018,target=/source \
+               --mount type=bind,source=/media/dev-2018/workspace,target=/workspace \
                --name=debian-eclipse-php \
            ewsdocker/debian-eclipse-php:latest  
 
 ____  
-### Mapping docker host resources to the docker container
+#### Mapping docker host resources to the docker container
 The following is a list of exposed volumes and the intended use:
-
 ____  
 
 <table>
   <tr>
-    <td ><b>/workspace</b></td>
+    <td><b>/workspace</b></td>
     <td>
       Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
     </td>
@@ -60,7 +69,7 @@ ____
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>--mount type=bind,source=${HOME}/workspace,target=/workspace</b>
       <br><br>
       will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
@@ -80,7 +89,7 @@ ____
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>--mount type=bind,source=${HOME}/bin,target=/userbin</b>
       <br><br>
       will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
@@ -101,7 +110,7 @@ ____
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>--mount type=bind,source=/usr/local/share/library,target=/library</b>
       <br><br>
       will map the <b>/library</b> directory on the docker <i>container</i> to the <b>/usr/local/share/library</b> directory on the docker <i>host</i>.
     </td>
@@ -121,7 +130,7 @@ ____
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>--mount type=bind,source=/media/dev-2018/ewsdocker,target=/source</b>
       <br><br>
       will map the <b>/source</b> dirctory on the docker <i>container</i> to the <b>/media/dev-2018/ewsdocker</b> directory on the docker <i>host</i>.
     </td>
@@ -132,22 +141,22 @@ ____
 ### Persistence
 In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
-    -v ${HOME}/.config/eclipse:/root  
+    --mount type=bind,source=${HOME}/.config/eclipse,target=/root  
 
 Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
 ### Timestamps
 It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
 
-    -v /etc/localtime:/etc/localtime:ro  
+    --mount type=bind,source=/etc/localtime,target=/etc/localtime,readonly  
 
 ____  
 ### About the X11 Server / GUI Stack
 The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
 
     docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               --mount type=bind,source=/tmp/.X11-unix,target=/tmp/.X11-unix \
+               --mount type=bind,source=${HOME}/.Xauthority,target=${HOME}/.Xauthority \
 
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
