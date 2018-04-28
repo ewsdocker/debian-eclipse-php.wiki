@@ -22,7 +22,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.4</td>
       <td>master</td>
       <td>3.0.5</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -30,7 +30,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.4</td>
       <td>master</td>
       <td>3.0.5</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -38,7 +38,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.3</td>
       <td>master</td>
       <td>3.0.4</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -46,7 +46,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.2</td>
       <td>master</td>
       <td>3.0.4</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -54,7 +54,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.0</td>
       <td>master</td>
       <td>3.0.4</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -62,7 +62,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.1.0</td>
       <td>master</td>
       <td>3.0.4</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -73,7 +73,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.4</td>
       <td>master</td>
       <td>2.1.1</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.3</td>
       <td>master</td>
       <td>2.1.1</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -89,7 +89,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.2</td>
       <td>master</td>
       <td>2.1.1</td>
-      <td>eclipse-php-oxygen-3a</td>
+      <td>4.7.3a (Oxygen-3a)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -97,7 +97,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.1</td>
       <td>master</td>
       <td>2.1.1</td>
-      <td>eclipse-php-oxygen-3</td>
+      <td>4.7.3a (Oxygen-3)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -105,7 +105,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.0</td>
       <td>master</td>
       <td>2.1.0</td>
-      <td>eclipse-php-oxygen-2</td>
+      <td>4.7.3a (Oxygen-2)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
