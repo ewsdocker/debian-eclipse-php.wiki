@@ -97,7 +97,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.1</td>
       <td>master</td>
       <td>2.1.1</td>
-      <td>4.7.3a (Oxygen-3)</td>
+      <td>4.7.3 (Oxygen-3)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
@@ -105,7 +105,7 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>1.0.0</td>
       <td>master</td>
       <td>2.1.0</td>
-      <td>4.7.3a (Oxygen-2)</td>
+      <td>4.7.2 (Oxygen-2)</td>
       <td>5.6.35</td>
     </tr>
     <tr>
