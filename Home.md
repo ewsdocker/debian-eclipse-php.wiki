@@ -1,9 +1,9 @@
-ewsdocker/debian-eclipse-php
+## ewsdocker/debian-eclipse-php
 
-Eclipse PDT (Php Development) with Php 5.6 in a Debian image.__  
+**Eclipse PDT (Php Development) with Php 5.6 in a Debian image.**  
 ____  
 
-Latest and Stable Versions.  
+**Latest and Stable Versions.**  
 
 <table>
   <thead>
@@ -44,8 +44,7 @@ Details of the meaning of the docker tags, and what the image contains, are avai
 ____  
 ## Overview  
 
-__ewsdocker/debian-eclipse-php__ is built upon __EarthWalkSoftware/debian-base-gui:latest__ and provides
-the current _Eclipse PDT_ version and _Php 5.6_ in a Docker image.  
+__ewsdocker/debian-eclipse-php__ is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) and provides the current _Eclipse PDT_ version and _Php 5.6_ in a Docker image.  
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  
