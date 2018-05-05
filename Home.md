@@ -21,12 +21,18 @@ ____
     <tr>
       <td><b>Edge</b></td>
       <td>edge</td>
-      <td>1.1.5</td>
+      <td>1.1.6</td>
       <td>2018-05-05</td>
     </tr>
     <tr>
       <td><b>Latest</b></td>
       <td>latest</td>
+      <td>1.1.5</td>
+      <td>2018-05-05</td>
+    </tr>
+    <tr>
+      <td><b>Stable</b></td>
+      <td>stable</td>
       <td>1.1.0</td>
       <td>2018-04-19</td>
     </tr>
