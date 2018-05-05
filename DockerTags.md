@@ -18,8 +18,8 @@ The following table shows the relationship between the **tag** name, **branch** 
   </thead>
   <tbody>
     <tr>
-      <td>1.1.4</td>
-      <td>1.1.4</td>
+      <td>1.1.5</td>
+      <td>1.1.5</td>
       <td>master</td>
       <td>3.0.5</td>
       <td>4.7.3a (Oxygen-3a)</td>
@@ -27,6 +27,14 @@ The following table shows the relationship between the **tag** name, **branch** 
     </tr>
     <tr>
       <td>edge</td>
+      <td>1.1.5</td>
+      <td>master</td>
+      <td>3.0.5</td>
+      <td>4.7.3a (Oxygen-3a)</td>
+      <td>5.6.35</td>
+    </tr>
+    <tr>
+      <td>1.1.4</td>
       <td>1.1.4</td>
       <td>master</td>
       <td>3.0.5</td>
