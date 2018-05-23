@@ -24,16 +24,20 @@ The following command will install the **debian-eclipse-php.run** script into th
 
     docker run --rm \
                -v ${HOME}/.config/docker/eclipse/php:/root \
-               -v ${HOME}/.local/share/applications/:/root/desktop \
                -v ${HOME}/bin:/userbin \
            ewsdocker/debian-eclipse-php setup  
 
 
 After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
 
-Starting with _version 1.1.3_, the Eclipse icon, **icon.xpm**, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder on the docker _host_.  
+Starting with **version 1.1.3**, the Eclipse icon, **icon.xpm**, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder on the docker _host_.  The icon can be used in a custom desktop definition file by pointing the icon entry to _${HOME}/.config/docker/eclipse/php/icon.xpm_.
 
-Also, beginning with _version 1.1.6_, the **eclipse-php.desktop** file will be placed in the _${HOME}/.local/share/applications_ folder.  
+
+Also, beginning with **version 1.1.6**, the **eclipse-php.desktop** file, compatable with the **LXDE** desktop, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder.  The **eclipse-php.desktop** file should be copied from _${HOME}/.config/docker/eclipse/php_ to the docker host _/usr/share/applications_ folder before using it.
+
+    sudo cp ${HOME}/.config/docker/eclipse/php/eclipse-php.desktop /usr/share/applications  
+    sudo chmod 644 /usr/share/applications/eclipse-php.desktop  
+
 
 ____  
 #### debian-eclipse-php.run  
@@ -51,7 +55,7 @@ The script is a sample and should be modified for personal use.  Refer to the di
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v /etc/localtime:/etc/localtime,readonly \
+               -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/.config/docker/eclipse/php:/root \
                -v /media/dev-2018/git/ewsdocker:/project \
                -v /media/dev-2018:/source \
