@@ -1,6 +1,20 @@
 ## ewsdocker/debian-eclipse-php
 
 **Eclipse PDT (Php Development) with Php 5.6 in a Debian image.**  
+
+<table>
+  <tr>
+    <th colspan="3">NOTE</th>
+  </tr>
+  <tr>
+    <td>&nbsp;&nbsp;</td>
+    <td>
+      <ul><b>ewsdocker/debian-eclipse-php</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
+      </ul> 
+    </td>
+    <td>&nbsp;&nbsp;</td>
+  </tr>
+</table>  
 ____  
 
 **Latest and Stable Versions.**  
@@ -29,12 +43,6 @@ ____
       <td>latest</td>
       <td>1.1.5</td>
       <td>2018-05-05</td>
-    </tr>
-    <tr>
-      <td><b>Stable</b></td>
-      <td>stable</td>
-      <td>1.1.0</td>
-      <td>2018-04-19</td>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
