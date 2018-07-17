@@ -15,6 +15,7 @@
     <td>&nbsp;&nbsp;</td>
   </tr>
 </table>  
+
 ____  
 
 **Latest and Stable Versions.**  
@@ -33,10 +34,10 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
-      <td>edge</td>
+      <td><b>1.1.6</b></td>
       <td>1.1.6</td>
-      <td>2018-05-05</td>
+      <td>1.1.6</td>
+      <td>2018-07-14</td>
     </tr>
     <tr>
       <td><b>Latest</b></td>
