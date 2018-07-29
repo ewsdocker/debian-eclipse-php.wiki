@@ -170,9 +170,9 @@ ____
 
 **Mapping docker host resources to the docker container**  
 
-The following is a list of exposed volumes and the intended use (note that any **docker host directory** or **docker volume** can be mapped to an arbitrary **docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory).
+The following is a list of exposed volumes and the intended use (note that any **Docker host directory** or **Docker volume** can be mapped to an arbitrary **Docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory).
 
-If a listed **docker container** volume is not provided, it will default to an internal **docker container** directory, and will not be persisted between <b>docker run</b> commands.  
+If a listed **Docker container** volume is not provided, it will default to an internal **Docker container** directory, and will not be persisted between <b>docker run</b> commands.  
 
 <ul>
 <table>
