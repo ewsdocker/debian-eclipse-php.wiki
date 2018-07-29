@@ -17,10 +17,10 @@ The following table shows the relationship between the **release label** name,  
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
-      <td>photon-9.5.0</td>
-      <td>photon-9.5.0</td>
+      <td>photon-edge</td>
+      <td>photon-edge</td>
       <td>9.5.0</td>
-      <td>Photon-R</td>
+      <td>Photon R</td>
       <td>9.5</td>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
@@ -29,7 +29,7 @@ The following table shows the relationship between the **release label** name,  
       <td><b>latest</b></td>
       <td>latest</td>
       <td>9.5.0</td>
-      <td>oxygen-3a</td>
+      <td>Oxygen 3a</td>
       <td>9.5</td>
     </tr>
     <tr>
@@ -37,7 +37,7 @@ The following table shows the relationship between the **release label** name,  
       <td>oxygen-9.5.0</td>
       <td>oxygen-9.5.0</td>
       <td>9.5.0</td>
-      <td>Oxygen-3a</td>
+      <td>Oxygen 3a</td>
       <td>9.5</td>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
@@ -46,7 +46,7 @@ The following table shows the relationship between the **release label** name,  
       <td><b>1.1.10</b></td>
       <td>1.1.10</td>
       <td>1.1.10</td>
-      <td>oxygen-3a</td>
+      <td>Oxygen 3a</td>
       <td>9.4</td>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
