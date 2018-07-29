@@ -1,13 +1,13 @@
-### About Php 5.6  
+#### About Php 5.6  
 
 The **Php** _5.6_ package is no longer available in the standard **Debian** _9.4_ or _9.5_ libraries.  However, several independent packages are available.  
 
-The package chosen to provide **Php** _5.6_ is from [**Deb.Sury.Org**](http://deb.sury.org), "a home for packaging various software into **Debian** and **Ubuntu**... [the] most notable package under **DEB.SURY.ORG** is the **PHP** packaging."  
+The package chosen to provide **Php** _5.6_ is from **[Deb.Sury.Org](http://deb.sury.org)**, "a home for packaging various software into **Debian** and **Ubuntu**... [the] most notable package under **DEB.SURY.ORG** is the **PHP** packaging."  
 
-The package downloaded from **deb.sury.org** includes **Php** versions _5.6_, _7.0_, _7.1_ and _7.2_, although **Php** _5.6_ is the only version used in this project.  There is a project on [GitHub](https://github.com/) to report errors/problems to the project at [oerdnj/deb.sury.org](https://github.com/oerdnj/deb.sury.org), and a Wiki detailing how to use the package at [oerdjn Wiki](https://github.com/oerdnj/deb.sury.org/wiki).
+The package downloaded from **deb.sury.org** includes **Php** versions _5.6_, _7.0_, _7.1_ and _7.2_, although **Php** _5.6_ is the only version used in this project.  There is a project on [GitHub](https://github.com/) to report errors/problems to the project at [oerdnj/deb.sury.org](https://github.com/oerdnj/deb.sury.org), and a Wiki detailing how to use the package at [oerdnj Wiki](https://github.com/oerdnj/deb.sury.org/wiki).
 ____  
 **Installing the deb.sury.org Php 5.6 package**  
-The _apt package management_ direcotry is updated with the **deb.sury.org** repository:
+The _apt package management_ directory is updated with the **deb.sury.org** repository:
 
     echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" > /etc/apt/sources.list.d/php.list 
     wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg 

@@ -1,50 +1,55 @@
-**Docker Tags**  
-____
+#### Docker Tags  
+
 The following table shows the relationship between the **release label** name,  ** git branch** name, **docker tag** name, **eclipse** version, **debian** version, and **php** version:  
 
 <table>
   <thead>
     <tr>
+      <th>Branch</th>
       <th>Label</th>
-      <th>Git Branch</th>
-      <th>Docker Tag</th>
-      <th>Eclipse Release</th>
-      <th>debian-base</th>
+      <th>Tag</th>
+      <th>Version</th>
+      <th>Eclipse</th>
+      <th>debian</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon-9.5.0<b></td>
-      <td>photon</td>
+      <td><b>photon</b></td>
       <td>photon-9.5.0</td>
+      <td>photon-9.5.0</td>
+      <td>9.5.0</td>
       <td>Photon-R</td>
-      <td>9.5.0</td>
+      <td>9.5</td>
     </tr>
-    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>oxygen-9.5.0</b></td>
-      <td>oxygen</td>
-      <td>oxygen-9.5.0</td>
-      <td>Oxygen-3a</td>
-      <td>9.5.0</td>
-    </tr>
-    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
-    <tr>
+      <td><b>oxygen</b></td>
       <td><b>latest</b></td>
-      <td>master</td>
-      <td>1.1.10</td>
+      <td>latest</td>
+      <td>9.5.0</td>
       <td>oxygen-3a</td>
-      <td>3.0.9</td>
+      <td>9.5</td>
     </tr>
     <tr>
+      <td><b>oxygen</b></td>
+      <td>oxygen-9.5.0</td>
+      <td>oxygen-9.5.0</td>
+      <td>9.5.0</td>
+      <td>Oxygen-3a</td>
+      <td>9.5</td>
+    </tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><b>master</b></td>
       <td><b>1.1.10</b></td>
-      <td>master</td>
+      <td>1.1.10</td>
       <td>1.1.10</td>
       <td>oxygen-3a</td>
-      <td>3.0.9</td>
+      <td>9.4</td>
     </tr>
-    <tr><th colspan=5>&nbsp;</th></tr>
+    <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
 </table>  
 
