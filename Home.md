@@ -59,7 +59,7 @@ ____
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
       <td>photon-edge</td>
@@ -69,7 +69,7 @@ ____
       <td>9.5</td>
       <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
       <td><b>latest</b></td>
@@ -88,7 +88,7 @@ ____
       <td>9.5</td>
       <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>master</b></td>
       <td>1.1.10</td>
@@ -98,7 +98,7 @@ ____
       <td>9.4</td>
       <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  

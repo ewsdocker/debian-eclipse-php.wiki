@@ -62,9 +62,9 @@ ____
 
 **NOTE:**
 <ul>
-The <b>Master</b> branch is at _end-of-life_.  The <b>ewsdocker/debian-eclipse-php:1.1.10</b> (_Oxygen 3a_) release will no longer receive new features, and will be supported as a maintenance release.  Updates will only be released for fixes to existing structure and features  These will be released as "dash" releases (<b>-1</b>, <b>-2</b>, ...) to the <b>ewsdocker/debian-eclipse-php:1.1.10</b> final release.    
+The <b>Master</b> branch is at <i>end-of-life</i>.  The <b>ewsdocker/debian-eclipse-php:1.1.10</b> (<i>Oxygen 3a</i>) release will no longer receive new features, and will be supported as a maintenance release.  Updates will only be released for fixes to existing structure and features  These will be released as "dash" releases (<b>-1</b>, <b>-2</b>, ...) to the <b>ewsdocker/debian-eclipse-php:1.1.10</b> final release.    
 
-The reason for doing this is to split the development into multiple branches, initially to allow support for both the <b>Oxygen</b> and <b>Photon</b> Eclipse IDE releases. The goal is to make it easier to support future branching.
+The reason for doing this is to split the development into multiple branches, initially to allow support for both the <b>Oxygen</b> and <b>Photon</b> Eclipse IDE releases. This change makes it easier to support future branching.
 </ul>
 ____  
 
