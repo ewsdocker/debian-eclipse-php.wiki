@@ -25,8 +25,8 @@ ____
 ____  
 **About the size of the image**  
 <ul>
+
 The main design specifications of the <b>ewsdocker</b> desktop application images are:  
-<br>
 <ol>
  <li>Provide the same desktop experience as the user would have on a full application installation on a host desktop (including desktop menu interface, audio, video, multimedia, ...);</li>
  <li>Install the latest release directly from the software vendor's repository, or a certified mirror, reducing dependencies on host operating system implementations of the application;</li>
