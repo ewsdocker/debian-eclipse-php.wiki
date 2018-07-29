@@ -1,6 +1,6 @@
 ### Docker Tags  
 
-The following table shows the relationship between the **release label** name,  ** git branch** name, **docker tag** name, **eclipse** version, **debian** version, and **php** version:  
+The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version, **debian** version, and **php** version:  
 
 <table>
   <thead>
@@ -11,10 +11,11 @@ The following table shows the relationship between the **release label** name,  
       <th>Version</th>
       <th>Eclipse</th>
       <th>debian</th>
+      <th>php</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
       <td>photon-edge</td>
@@ -22,8 +23,9 @@ The following table shows the relationship between the **release label** name,  
       <td>9.5.0</td>
       <td>Photon R</td>
       <td>9.5</td>
+      <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
       <td><b>latest</b></td>
@@ -31,6 +33,7 @@ The following table shows the relationship between the **release label** name,  
       <td>9.5.0</td>
       <td>Oxygen 3a</td>
       <td>9.5</td>
+      <td>5.6</td>
     </tr>
     <tr>
       <td><b>oxygen</b></td>
@@ -39,17 +42,19 @@ The following table shows the relationship between the **release label** name,  
       <td>9.5.0</td>
       <td>Oxygen 3a</td>
       <td>9.5</td>
+      <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>master</b></td>
-      <td><b>1.1.10</b></td>
+      <td>1.1.10</td>
       <td>1.1.10</td>
       <td>1.1.10</td>
       <td>Oxygen 3a</td>
       <td>9.4</td>
+      <td>5.6</td>
     </tr>
-    <tr><th colspan=6>&nbsp;</th></tr>
+    <tr><th colspan=7>&nbsp;</th></tr>
   </tbody>
 </table>  
 
@@ -57,9 +62,9 @@ ____
 
 **NOTE:**
 <ul>
-The **Master** branch is at _end-of-life_.  The **ewsdocker/debian-eclipse-php:1.1.10** (_Oxygen-3a_) release will no longer receive new features, and will be supported as a maintenance release.  Updates will only be released for fixes to existing structure and features  These will be released as "dash" releases (**-1**, **-2**, ...) to the **ewsdocker/debian-eclipse-php:1.1.10** final release.    
+The <b>Master</b> branch is at _end-of-life_.  The <b>ewsdocker/debian-eclipse-php:1.1.10</b> (_Oxygen 3a_) release will no longer receive new features, and will be supported as a maintenance release.  Updates will only be released for fixes to existing structure and features  These will be released as "dash" releases (<b>-1</b>, <b>-2</b>, ...) to the <b>ewsdocker/debian-eclipse-php:1.1.10</b> final release.    
 
-The reason for doing this is to split the development into multiple branches, initially to allow support for both the **Oxygen** and **Photon** Eclipse releases. The goal is to make it easier to support future branching.
+The reason for doing this is to split the development into multiple branches, initially to allow support for both the <b>Oxygen</b> and <b>Photon</b> Eclipse IDE releases. The goal is to make it easier to support future branching.
 </ul>
 ____  
 
