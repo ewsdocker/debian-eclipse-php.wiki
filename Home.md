@@ -20,6 +20,9 @@ ____
 </table>  
 
 ____  
+
+**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !
+____  
 **About the size of the image**  
 <ul>
 The main design specifications of the <b>ewsdocker</b> desktop application images are:  
@@ -28,7 +31,7 @@ The main design specifications of the <b>ewsdocker</b> desktop application image
  <li>Provide the same desktop experience as the user would have on a full application installation on a host desktop (including desktop menu interface, audio, video, multimedia, ...);</li>
  <li>Install the latest release directly from the software vendor's repository, or a certified mirror, reducing dependencies on host operating system implementations of the application;</li>
  <li>Provide isolation of the <b>Docker</b> container applications from the <b>Docker</b> host;
- <li>Leverage <b>Docker</b> container capabilities to quickly perform updates and to recover from software corruption;</li>
+ <li>Leverage <b>Docker</b> container capabilities to quickly perform container replications, container updates, and recovery from software malfunction/corruption;</li>
  <li>Provide persistence of application settings between <b>docker run</b> commands, and between future releases, allowing fast container deletion and re-creation.</li>
 </ol>
  
@@ -36,6 +39,10 @@ Most of the <b>ewsdocker</b> desktop application images are based on the latest 
 
 Obviously, these <b>Docker</b> images tend to be rather large compared to most <b>Docker</b> images. It may take a bit longer to download, but the convenience of having the application in a <b>docker image</b> is worth the small, (usually) one time investment in download time.
 </ul>
+
+____  
+
+**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !  
 
 ____  
 **Current Release Versions.** 
@@ -93,9 +100,6 @@ ____
 </table>  
 </ul>  
 
-____  
-
-**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  
