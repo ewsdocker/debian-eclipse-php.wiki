@@ -61,8 +61,8 @@ ____
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
-      <td>photon-9.5.0</td>
-      <td>photon-9.5.0</td>
+      <td>photon-edge</td>
+      <td>photon-edge</td>
       <td>9.5.0</td>
       <td>Photon-R</td>
       <td>9.5</td>
@@ -87,7 +87,7 @@ ____
     </tr>
     <tr>
       <td><b>master</b></td>
-      <td><b>1.1.10</b></td>
+      <td>1.1.10</td>
       <td>1.1.10</td>
       <td>1.1.10</td>
       <td>oxygen-3a</td>
