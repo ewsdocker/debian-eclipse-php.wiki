@@ -7,7 +7,7 @@ To do this,
   <li>If the container is not currently running, start (or restart) the <b>ewsdocker/debian-eclipse-php</b> container;</li>  
   <li>After the GUI interface is presented, return to the docker <i>host</i> console (where the container was started) and enter the following docker <i>exec</i> command:</li>  
 
-    docker exec -it debian-eclipse-php /bin/bash  
+    docker exec -it debian-eclipse-php-"branch"-"version" /bin/bash  
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.</li>  
   <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which may have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).</li>  

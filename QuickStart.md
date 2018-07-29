@@ -1,78 +1,186 @@
 ## Quick Start
 
-The information on this page has been tailored to get the **ewsdocker/debian-eclipse-php** container built as simply as possible.  
+The information on this page has been designed to get the **ewsdocker/debian-eclipse-php** container built as quickly as possible.  
 
 ____  
-### Downloading ewsdocker/debian-eclipse-php (optional)
-Although downloading the **ewsdocer/debian-eclipse-php** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+**Installing ewsdocker/debian-eclipse-php**  
 
-    docker pull ewsdocker/debian-eclipse-php
+The following scripts will download the the selected **ewsdocker/debian-eclipse-php** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
-will download the **latest** version to the docker _host_.  The following command
+The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
-    docker pull ewsdocker/debian-eclipse-php:1.1.3  
-
-will download the **1.1.3** version of the docker _image_, and the command  
+<dl>
+ <dt>ewsdocker/debian-eclipse-php:photon-9.5.0</dt><dd>
   
-      docker pull ewsdocker/debian-eclipse-php:edge  
-  
-will download the **edge** version to the docker _host_.  
-
-____  
-### Installing the _Run_ script
-The following command will install the **debian-eclipse-php.run** script into the designated **/userbin** folder on the docker host:
-
     docker run --rm \
-               -v ${HOME}/.config/docker/eclipse/php:/root \
                -v ${HOME}/bin:/userbin \
-           ewsdocker/debian-eclipse-php setup  
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-photon-9.5.0:/root \
+               --name=debian-eclipse-php-photon-9.5.0 \
+           ewsdocker/debian-eclipse-php:photon-9.5.0 lms-setup  
 
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-php:oxygen-9.5.0</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-oxygen-9.5.0:/root \
+               --name=debian-eclipse-php-oxygen-9.5.0 \
+           ewsdocker/debian-eclipse-php:oxygen-9.5.0 lms-setup  
 
-After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-php:1.1.10</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-oxygen-1.1.10:/root \
+               --name=debian-eclipse-php-oxygen-1.1.10 \
+           ewsdocker/debian-eclipse-php:1.1.10 lms-setup  
 
-Starting with **version 1.1.3**, the Eclipse icon, **icon.xpm**, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder on the docker _host_.  The icon can be used in a custom desktop definition file by pointing the icon entry to _${HOME}/.config/docker/eclipse/php/icon.xpm_.
+  </dd>
+ </dt>
+</dl>
 
+Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
-Also, beginning with **version 1.1.6**, the **eclipse-php.desktop** file, compatable with the **LXDE** desktop, will be placed in the _${HOME}/.config/docker/eclipse/php_ folder.  The **eclipse-php.desktop** file should be copied from _${HOME}/.config/docker/eclipse/php_ to the docker host _/usr/share/applications_ folder before using it.
-
-    sudo cp ${HOME}/.config/docker/eclipse/php/eclipse-php.desktop /usr/share/applications  
-    sudo chmod 644 /usr/share/applications/eclipse-php.desktop  
-
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Volume</th>
+   <th>Docker Host Directory</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>/userbin</td>
+   <td>~/bin</td>
+  </tr>
+  <tr>
+   <td>/usrlocal</td>
+   <td>~/.local</td>
+  </tr>
+  <tr>
+   <td>/conf</td>
+   <td>~/.config/docker</td>
+  </tr>
+  <tr>
+   <td>/root<br>&nbsp;<br>&nbsp;</td>
+   <td>~/.config/docker/debian-eclipse-php-photon-9.5.0 or<br>
+       ~/.config/docker/debian-eclipse-php-oxygen-9.5.0 or<br>
+       ~/.config/docker/debian-eclipse-php-1.1.10</td>
+  </tr>
+ </tbody>
+</table>
+</ul>
+The following table shows the setting of container value(s):  
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Variable</th>
+   <th>Suggested value</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>LMS_BASE</td>
+   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+  </tr>
+ </tbody>
+</table>
+</ul>  
 
 ____  
-#### debian-eclipse-php.run  
 
-Assuming that the following volume definition 
+**Running the installed scripts**
 
-    -v v${HOME}/bin:/userbin  
+After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
+<ol>
+ <li>the executable scripts have been copied to **~/bin**;</li>
+ <li>the application desktop file(s) have been copied to **~/.local/share/applications**, and are availablie in any <i>task bar</i> menu;</li>
+ <li>the associated <b>debian-eclipse-php-"branch"-"version"</b> executable script (shown below) will be found in **~/.local/bin**, and <i>should</i> be customized with proper local volume names;</li>
+</ol> 
 
-as shown in the example above, the debian-eclipse-php.run script can be started with  
+____  
 
-    ~/bin/debian-eclips-php.run
+**Executable scripts**  
 
-The script is a sample and should be modified for personal use.  Refer to the discussion below.
 
+<dl>
+ <dt>ewsdocker/debian-eclipse-php:photon-9.5.0</dt><dd>
+  
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/.config/docker/eclipse/php:/root \
-               -v /media/dev-2018/git/ewsdocker:/project \
-               -v /media/dev-2018:/source \
-               -v /media/dev-2018/workspace:/workspace \
-               --name=debian-eclipse-php \
-           ewsdocker/debian-eclipse-php:latest  
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-php-photon-9.5.0:/root \
+               --name=debian-eclipse-php-photon-9.5.0 \
+          ewsdocker/debian-eclipse-php:photon-9.5.0  
+
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-php:oxygen-9.5.0</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-php-oxygen-9.5.0:/root \
+               --name=debian-eclipse-php-oxygen-9.5.0 \
+           ewsdocker/debian-eclipse-php:oxygen-9.5.0  
+
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-php:1.1.10</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-php-1.1.10:/root \
+               --name=debian-eclipse-php-1.1.10 \
+           ewsdocker/debian-eclipse-php:1.1.10  
+
+  </dd>
+ </dt>
+</dl>
 
 ____  
-#### Mapping docker host resources to the docker container
-The following is a list of exposed volumes and the intended use:
-____  
+<a name="mapping"></a>  
 
+**Mapping docker host resources to the docker container**  
+
+The following is a list of exposed volumes and the intended use (note that any **docker host directory** or **docker volume** can be mapped to an arbitrary **docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory).
+
+If a listed **docker container** volume is not provided, it will default to an internal **docker container** directory, and will not be persistent between <b>docker run</b> commands.  
+
+<ul>
 <table>
+ <tbody>
   <tr>
     <td><b>/workspace</b></td>
     <td>
-      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the user-defined <b>workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr>
@@ -84,11 +192,7 @@ ____
       will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
-</table>  
-
-____  
-
-<table>
+  <tr><td colspan=2>&nbsp;</td></tr>
   <tr>
     <td ><b>/userbin</b></td>
     <td>
@@ -104,11 +208,7 @@ ____
       will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
-</table>  
-
-____  
-
-<table>
+  <tr><td colspan=2>&nbsp;</td></tr>
   <tr>
     <td ><b>/library</b></td>
     <td>
@@ -125,11 +225,7 @@ ____
       will map the <b>/library</b> directory on the docker <i>container</i> to the <b>/usr/local/share/library</b> directory on the docker <i>host</i>.
     </td>
   </tr>
-</table>  
-
-____  
-
-<table>
+  <tr><td colspan=2>&nbsp;</td></tr>
   <tr>
     <td ><b>/source</b></td>
     <td>
@@ -145,24 +241,26 @@ ____
       will map the <b>/source</b> dirctory on the docker <i>container</i> to the <b>/media/dev-2018/ewsdocker</b> directory on the docker <i>host</i>.
     </td>
   </tr>
+ </tbody>
 </table>  
+</ul>  
 
 ____  
-### Persistence
+**Persistence**  
 In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
-    -v ${HOME}/.config/eclipse:/root  
+    -v ${HOME}/.config/docker/debian-eclipse-php-"branch"-"version":/root  
 
-Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/eclipse** docker _host_ directory to the **/root** directory in the docker _container_.  
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-eclipse-php-"branch"-"version"** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
-### Timestamps
+**Timestamps**  
 It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
 
     -v /etc/localtime:/etc/localtime:ro  
 
 ____  
-### About the X11 Server / GUI Stack
-The **ewsdocker/debian-eclipse-php** image is built on the [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
+**About the X11 Server / GUI Stack**  
+The **ewsdocker/debian-eclipse-php** image is built on the [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki) docker image, which is built on the [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker image. These two docker images provide the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
 
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \

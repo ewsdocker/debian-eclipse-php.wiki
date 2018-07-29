@@ -2,64 +2,100 @@
 
 **Eclipse PDT (Php Development) with Php 5.6 in a Debian image.**  
 
+Now with support for
++ **Eclipse Photon R** 
++ **Eclipse Oxygen 3a**  
+
+____  
+
 <table>
   <tr>
     <th colspan="3">NOTE</th>
   </tr>
   <tr>
-    <td>&nbsp;&nbsp;</td>
-    <td>
-      <ul><b>ewsdocker/debian-eclipse-php</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
-      </ul> 
-    </td>
-    <td>&nbsp;&nbsp;</td>
+    <td colspan="3"><b>ewsdocker/debian-eclipse-php</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.<br><br>  
+    Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and information about running on a host without <b>Docker</b> <i>user namespace</i>s.
+    &nbsp;&nbsp;</td>
   </tr>
 </table>  
 
 ____  
+**About the size of the image**  
+<ul>
+The main design specifications of the <b>ewsdocker</b> desktop application images are:  
+<br>
+<ol>
+ <li>Provide the same desktop experience as the user would have on a full application installation on a host desktop (including desktop menu interface, audio, video, multimedia, ...);</li>
+ <li>Install the latest release directly from the software vendor's repository, or a certified mirror, reducing dependencies on host operating system implementations of the application;</li>
+ <li>Provide isolation of the <b>Docker</b> container applications from the <b>Docker</b> host;
+ <li>Leverage <b>Docker</b> container capabilities to quickly perform updates and to recover from software corruption;</li>
+ <li>Provide persistence of application settings between <b>docker run</b> commands, and between future releases, allowing fast container deletion and re-creation.</li>
+</ol>
+ 
+Most of the <b>ewsdocker</b> desktop application images are based on the latest <b>Debian</b> docker image, since we have had fewer problems implementing the desktop applications on that platform.  
 
-**Latest and Stable Versions.**  
+Obviously, these <b>Docker</b> images tend to be rather large compared to most <b>Docker</b> images. It may take a bit longer to download, but the convenience of having the application in a <b>docker image</b> is worth the small, (usually) one time investment in download time.
+</ul>
 
+____  
+**Current Release Versions.** 
+ 
+<ul>
 <table>
   <thead>
     <tr>
-      <th>Release</th>
+      <th>Branch</th>
       <th>Label</th>
+      <th>Tag</th>
       <th>Version</th>
-      <th>Date</th>
+      <th>Eclipse Release</th>
+      <th>debian-base</th>
     </tr>
   </thead>
   <tbody>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td colspan=4>&nbsp;</td>
+      <td><b>photon</b></td>
+      <td><b>photon-9.5.0</b></td>
+      <td>photon-9.5.0</td>
+      <td>9.5.0</td>
+      <td>Photon-R</td>
+      <td>9.5.0</td>
     </tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>1.1.6</b></td>
-      <td>1.1.6</td>
-      <td>1.1.6</td>
-      <td>2018-07-14</td>
+      <td><b>oxygen</b></td>
+      <td><b>oxygen-9.5.0</b></td>
+      <td>oxygen-9.5.0</td>
+      <td>9.5.0</td>
+      <td>Oxygen-3a</td>
+      <td>9.5.0</td>
     </tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>Latest</b></td>
+      <td><b>master</b></td>
+      <td><b>latest</b></td>
       <td>latest</td>
-      <td>1.1.5</td>
-      <td>2018-05-05</td>
+      <td>1.1.10</td>
+      <td>oxygen-3a</td>
+      <td>3.0.9</td>
     </tr>
     <tr>
-      <td colspan=4>&nbsp;</td>
+      <td><b>master</b></td>
+      <td><b>1.1.10</b></td>
+      <td>1.1.10</td>
+      <td>1.1.10</td>
+      <td>oxygen-3a</td>
+      <td>3.0.9</td>
     </tr>
+    <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
 </table>  
+</ul>  
 
-**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly **unstable**.  
-
-Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/tags/) page.  
-
-Details of the meaning of the docker tags, and what the image contains, are available at the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) **Wiki** page.  
 ____  
-## Overview  
 
-__ewsdocker/debian-eclipse-php__ is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) and provides the current _Eclipse PDT_ version and _Php 5.6_ in a Docker image.  
+**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  

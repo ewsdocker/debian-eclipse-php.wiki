@@ -1,150 +1,62 @@
-### Docker Tags
+**Docker Tags**  
 ____
-The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **eclipse** version, and **php** version:  
+The following table shows the relationship between the **release label** name,  ** git branch** name, **docker tag** name, **eclipse** version, **debian** version, and **php** version:  
 
 <table>
   <thead>
     <tr>
-      <th colspan=5>Tags</th>
-    </tr>
-    <tr>
       <th>Label</th>
-      <th>Docker</th>
-      <th>GitHub</th>
-      <th>debian-base-gui</th>
-      <th>Eclipse</th>
-      <th>Php</th>
+      <th>Git Branch</th>
+      <th>Docker Tag</th>
+      <th>Eclipse Release</th>
+      <th>debian-base</th>
     </tr>
   </thead>
   <tbody>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td>edge</td>
-      <td>1.1.6</td>
+      <td><b>photon-9.5.0<b></td>
+      <td>photon</td>
+      <td>photon-9.5.0</td>
+      <td>Photon-R</td>
+      <td>9.5.0</td>
+    </tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><b>oxygen-9.5.0</b></td>
+      <td>oxygen</td>
+      <td>oxygen-9.5.0</td>
+      <td>Oxygen-3a</td>
+      <td>9.5.0</td>
+    </tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><b>latest</b></td>
       <td>master</td>
-      <td>3.0.6</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
+      <td>1.1.10</td>
+      <td>oxygen-3a</td>
+      <td>3.0.9</td>
     </tr>
     <tr>
-      <td>latest</td>
-      <td>1.1.5</td>
+      <td><b>1.1.10</b></td>
       <td>master</td>
-      <td>3.0.5</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
+      <td>1.1.10</td>
+      <td>oxygen-3a</td>
+      <td>3.0.9</td>
     </tr>
-    <tr>
-      <td>stable</td>
-      <td>1.1.0</td>
-      <td>master</td>
-      <td>3.0.4</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td colspan=6>&nbsp;</td>
-    </tr>
-    <tr>
-      <td>1.1.5</td>
-      <td>1.1.5</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.1.4</td>
-      <td>1.1.4</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.1.3</td>
-      <td>1.1.3</td>
-      <td>master</td>
-      <td>3.0.4</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.1.2</td>
-      <td>1.1.2</td>
-      <td>master</td>
-      <td>3.0.4</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.1.0</td>
-      <td>1.1.0</td>
-      <td>master</td>
-      <td>3.0.4</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td colspan=6>&nbsp;</td>
-    </tr>
-    <tr>
-      <td>1.0.4</td>
-      <td>1.0.4</td>
-      <td>master</td>
-      <td>2.1.1</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.3</td>
-      <td>1.0.3</td>
-      <td>master</td>
-      <td>2.1.1</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.2</td>
-      <td>1.0.2</td>
-      <td>master</td>
-      <td>2.1.1</td>
-      <td>4.7.3a (Oxygen-3a)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.1</td>
-      <td>1.0.1</td>
-      <td>master</td>
-      <td>2.1.1</td>
-      <td>4.7.3 (Oxygen-3)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.0</td>
-      <td>1.0.0</td>
-      <td>master</td>
-      <td>2.1.0</td>
-      <td>4.7.2 (Oxygen-2)</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td colspan=6>&nbsp;</td>
-    </tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
   </tbody>
 </table>  
 
-**NOTES**:  
-  - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
-----
-## About Docker Tags  
-
-**docker pull** will pull the **latest** image by default.  
-
-The Docker **edge** tag is based on the GitHub **master** source, which is the development version, and should be assumed to be **unstable**.  
-
-Other Docker versions (branches or tags), if there are any, can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/tags/) page; GitHub source tags can be selected in the **Branch** selection box.  
-
-The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in a 0 (1.x.0, 2.x.0).  This is intended to be a stable base tag. Otherwise it is a patch to the base tag, and is designed to apply fixes or experimental features.  When the fixes / features are stable, the middle number is increased by 1 and the last number is reset to 0, indicating a stable version and a new base tag.  
 ____  
+
+**NOTE:**
+<ul>
+The **Master** branch is at _end-of-life_.  The **ewsdocker/debian-eclipse-php:1.1.10** (_Oxygen-3a_) release will no longer receive new features, and will be supported as a maintenance release.  Updates will only be released for fixes to existing structure and features  These will be released as "dash" releases (**-1**, **-2**, ...) to the **ewsdocker/debian-eclipse-php:1.1.10** final release.    
+
+The reason for doing this is to split the development into multiple branches, initially to allow support for both the **Oxygen** and **Photon** Eclipse releases. The goal is to make it easier to support future branching.
+</ul>
+____  
+
 [Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-eclipse-php/wiki)  
 
