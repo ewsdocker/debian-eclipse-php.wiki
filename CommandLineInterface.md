@@ -1,6 +1,6 @@
 ### Command-line Interface
 
-From time-to-time there will be a reason that a command-line interface is required.  Perhaps to add a new Php module, install/maintain a library, or maybe to test a Php script outside of the Eclipse environment.
+From time-to-time there will be a reason that a command-line interface is required.  Perhaps to add a new Php module, install/maintain a library, or maybe to test a Php script outside of the Eclipse IDE environment.
 
 ____  
 
