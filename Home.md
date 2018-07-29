@@ -24,7 +24,6 @@ ____
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !
 ____  
 **About the size of the image**  
-<ul>
 
 The main design specifications of the <b>ewsdocker</b> desktop application images are:  
 <ol>
@@ -38,7 +37,6 @@ The main design specifications of the <b>ewsdocker</b> desktop application image
 Most of the <b>ewsdocker</b> desktop application images are based on the latest <b>Debian</b> docker image, since we have had fewer problems implementing the desktop applications on that platform.  
 
 Obviously, these <b>Docker</b> images tend to be rather large compared to most <b>Docker</b> images. It may take a bit longer to download, but the convenience of having the application in a <b>docker image</b> is worth the small, (usually) one time investment in download time.
-</ul>
 
 ____  
 
