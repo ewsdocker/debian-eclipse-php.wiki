@@ -1,4 +1,4 @@
-#### Docker Tags  
+### Docker Tags  
 
 The following table shows the relationship between the **release label** name,  ** git branch** name, **docker tag** name, **eclipse** version, **debian** version, and **php** version:  
 

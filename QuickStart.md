@@ -1,4 +1,4 @@
-#### Quick Start
+### Quick Start
 
 The information on this page has been designed to get the **ewsdocker/debian-eclipse-php** container built as quickly as possible.  
 

@@ -1,4 +1,4 @@
-#### Eclipse for Php
+### Eclipse for Php
 
 Support is provided in <b>Eclipse Photon</b> and <b>Eclipse Oxygen</b> for <b>Eclipse PDT</b> in a <b>Docker</b> container.
 
