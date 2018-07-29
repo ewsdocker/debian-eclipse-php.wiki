@@ -100,4 +100,8 @@ ____
 
 ____  
 
+**Find out more about Docker Tags at the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) wiki page** !
+
+____  
+
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  
