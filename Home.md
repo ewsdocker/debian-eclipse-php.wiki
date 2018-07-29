@@ -53,28 +53,28 @@ ____
       <th>Label</th>
       <th>Tag</th>
       <th>Version</th>
-      <th>Eclipse Release</th>
-      <th>debian-base</th>
+      <th>Eclipse</th>
+      <th>debian</th>
     </tr>
   </thead>
   <tbody>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
-      <td><b>photon-9.5.0</b></td>
+      <td>photon-9.5.0</td>
       <td>photon-9.5.0</td>
       <td>9.5.0</td>
       <td>Photon-R</td>
-      <td>9.5.0</td>
+      <td>9.5</td>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
-      <td><b>oxygen-9.5.0</b></td>
+      <td>oxygen-9.5.0</td>
       <td>oxygen-9.5.0</td>
       <td>9.5.0</td>
       <td>Oxygen-3a</td>
-      <td>9.5.0</td>
+      <td>9.5</td>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
@@ -83,7 +83,7 @@ ____
       <td>latest</td>
       <td>1.1.10</td>
       <td>oxygen-3a</td>
-      <td>3.0.9</td>
+      <td>9.4</td>
     </tr>
     <tr>
       <td><b>master</b></td>
@@ -91,7 +91,7 @@ ____
       <td>1.1.10</td>
       <td>1.1.10</td>
       <td>oxygen-3a</td>
-      <td>3.0.9</td>
+      <td>9.4</td>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
