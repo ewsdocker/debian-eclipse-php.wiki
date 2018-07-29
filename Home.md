@@ -105,7 +105,7 @@ ____
 
 ____  
 
-**Find out more about Docker Tags at the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) wiki page** !
+**Find out more about Docker Tags on the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) Wiki page** !
 
 ____  
 

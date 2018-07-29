@@ -1,12 +1,12 @@
-### Eclipse for Php
+### Eclipse IDE with PDT (Php Development Tools)
 
-Support is provided in <b>Eclipse Photon</b> and <b>Eclipse Oxygen</b> for <b>Eclipse PDT</b> in a <b>Docker</b> container.
+Support is provided for <b>Eclipse IDE Photon</b> and <b>Eclipse IDE Oxygen</b> with <b>PDT</b> in a <b>Docker</b> container.
 
 ____  
 
-**Eclipse Photon**  
+**Eclipse IDE Photon**  
 
-The latest **Eclipse Photon PDT** release is loaded and installed from the **[Eclipse Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/)** (mirror):
+The latest **Eclipse IDE Photon PDT** release is loaded and installed from the **[Eclipse Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/)** (mirror):
 
     cd /usr/local/share
     wget -q http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/photon/R/eclipse-php-photon-R-linux-gtk-x86_64.tar.gz 
@@ -16,9 +16,9 @@ The latest **Eclipse Photon PDT** release is loaded and installed from the **[Ec
 The final step above makes the executable available by typing **eclipse** from the container's command line.
 
 ____  
-**Eclipse Oxygen**  
+**Eclipse IDE Oxygen**  
 
-The latest **Eclipse Oxygen PDT** release is loaded and installed from the **[Eclipse Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/)** (mirror):
+The latest **Eclipse IDE Oxygen PDT** release is loaded and installed from the **[Eclipse Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/)** (mirror):
 
     cd /usr/local/share
     wget -q http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/oxygen/3a/eclipse-php-oxygen-3a-linux-gtk-x86_64.tar.gz 
