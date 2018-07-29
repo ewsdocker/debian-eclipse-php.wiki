@@ -3,9 +3,9 @@ The **Php** _5.6_ package is no longer available in the standard **Debian** _9.4
 
 The package chosen to provide **Php** _5.6_ is from **[Deb.Sury.Org](http://deb.sury.org)**, 
 <ul>
-"a home for packaging various software into <b>Debian</b> and <b>Ubuntu</b>... [the] most notable package under <b>DEB.SURY.ORG</b> is the <b>PHP</b> packaging."  
+"... a home for packaging various software into <b>Debian</b> and <b>Ubuntu</b>... [the] most notable package under <b>DEB.SURY.ORG</b> is the <b>PHP</b> packaging."  
 </ul>
-The package downloaded from <b>deb.sury.org</b> includes <b>Php</b> versions <i>5.6</i>, <i>7.0</i>, <i>7.1</i> and <i>7.2</i>, although <b>Php <i>5.6</i></b> is the only version used in this project.  There is a project on [GitHub](https://github.com/) to report errors/problems to the project at [oerdnj/deb.sury.org](https://github.com/oerdnj/deb.sury.org), and a Wiki detailing how to use the package at [oerdnj Wiki](https://github.com/oerdnj/deb.sury.org/wiki).  
+The package downloaded from <b>deb.sury.org</b> includes <b>Php</b> versions <i>5.6</i>, <i>7.0</i>, <i>7.1</i> and <i>7.2</i>, although <b>Php <i>5.6</i></b> is the only version used in this project.  There is a project on <a href="https://github.com/">GitHub</a> to report errors/problems to the project at <a href="https://github.com/oerdnj/deb.sury.org">oerdnj/deb.sury.org</a>, and a Wiki detailing how to use the package at <a href="https://github.com/oerdnj/deb.sury.org/wiki">oerdnj Wiki</a>.  
 
 ____  
 

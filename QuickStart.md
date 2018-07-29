@@ -196,7 +196,7 @@ If a listed **docker container** volume is not provided, it will default to an i
   <tr>
     <td ><b>/userbin</b></td>
     <td>
-      Maps the <b>/userbin</b> directory on the docker <i>container</i> to the <b>bin</b> directory on the docker <i>host</i>.
+      Maps the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr>
@@ -205,7 +205,7 @@ If a listed **docker container** volume is not provided, it will default to an i
       <br><br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
       <br><br>
-      will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
+      will map the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr><td colspan=2>&nbsp;</td></tr>
