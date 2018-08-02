@@ -274,4 +274,4 @@ The **ewsdocker/debian-eclipse-php** image is built on the [ewsdocker/debian-ope
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
 
-[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Php 5.6](https://github.com/ewsdocker/debian-eclipse-php/wiki/Php-5.6)  
+[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Edge Testing](https://github.com/ewsdocker/debian-eclipse-php/wiki/EdgeTesting)  

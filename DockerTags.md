@@ -1,60 +1,51 @@
 ### Docker Tags  
 
-The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version, **debian** version, and **php** version:  
+The following table shows the relationship between the **Git Branch** name, **Git Tag**, **Eclipse IDE** version, and **Docker Tag** name:  
 
 <table>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>debian</th>
-      <th>php</th>
+      <th>Git Branch</th>
+      <th>Git Tag</th>
+      <th>Eclipse IDE</th>
+      <th>Docker Tag</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
-      <td>photon-edge</td>
-      <td>photon-edge</td>
+      <td>9.5.1</td>
+      <td>Photon R</td>
+      <td><b>photon-edge</b></td>
+    </tr>
+    <tr>
+      <td><b>photon</b></td>
       <td>9.5.0</td>
       <td>Photon R</td>
-      <td>9.5</td>
-      <td>5.6</td>
+      <td><b>photon-9.5.0</b></td>
     </tr>
-    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
-      <td><b>latest</b></td>
-      <td>latest</td>
-      <td>9.5.0</td>
+      <td>9.5.1</td>
       <td>Oxygen 3a</td>
-      <td>9.5</td>
-      <td>5.6</td>
+      <td><b>oxygen-edge</b></td>
     </tr>
     <tr>
       <td><b>oxygen</b></td>
-      <td>oxygen-9.5.0</td>
-      <td>oxygen-9.5.0</td>
       <td>9.5.0</td>
       <td>Oxygen 3a</td>
-      <td>9.5</td>
-      <td>5.6</td>
+      <td><b>oxygen-9.5.0</b></td>
     </tr>
-    <tr><th colspan=7>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
     <tr>
       <td><b>master</b></td>
       <td>1.1.10</td>
-      <td>1.1.10</td>
-      <td>1.1.10</td>
       <td>Oxygen 3a</td>
-      <td>9.4</td>
-      <td>5.6</td>
+      <td><b>1.1.10</b></td>
     </tr>
-    <tr><th colspan=7>&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>
 </table>  
 
