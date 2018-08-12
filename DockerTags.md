@@ -2,52 +2,65 @@
 
 The following table shows the relationship between the **Git Branch** name, **Git Tag**, **Eclipse IDE** version, and **Docker Tag** name:  
 
-<table>
+<ul>
+<table border=1>
   <thead>
     <tr>
+      <th>Docker Tag</th>
       <th>Git Branch</th>
       <th>Git Tag</th>
       <th>Eclipse IDE</th>
-      <th>Docker Tag</th>
     </tr>
   </thead>
   <tbody>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>9.5.1</td>
-      <td>Photon R</td>
-      <td><b>photon-edge</b></td>
+      <th><b>photon-edge</b></th>
+      <th><b>photon</b></th>
+      <th>9.5.2</th>
+      <th>Photon R</th>
     </tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>9.5.0</td>
-      <td>Photon R</td>
-      <td><b>photon-9.5.0</b></td>
+      <th><b>photon-9.5.1</b></th>
+      <th><b>photon</b></th>
+      <th>9.5.1</th>
+      <th>Photon R</th>
+    </tr>
+    <tr>
+      <th><b>photon-9.5.0</b></th>
+      <th><b>photon</b></th>
+      <th>9.5.0</th>
+      <th>Photon R</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>9.5.1</td>
-      <td>Oxygen 3a</td>
-      <td><b>oxygen-edge</b></td>
+      <th><b>oxygen-edge</b></th>
+      <th><b>oxygen</b></th>
+      <th>9.5.2</th>
+      <th>Oxygen 3a</th>
     </tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>9.5.0</td>
-      <td>Oxygen 3a</td>
-      <td><b>oxygen-9.5.0</b></td>
+      <th><b>oxygen-9.5.1</b></th>
+      <th><b>oxygen</b></th>
+      <th>9.5.1</th>
+      <th>Oxygen 3a</th>
+    </tr>
+    <tr>
+      <th><b>oxygen-9.5.0</b></th>
+      <th><b>oxygen</b></th>
+      <th>9.5.0</th>
+      <th>Oxygen 3a</th>
     </tr>
     <tr><th colspan=4>&nbsp;</th></tr>
     <tr>
-      <td><b>master</b></td>
-      <td>1.1.10</td>
-      <td>Oxygen 3a</td>
-      <td><b>1.1.10</b></td>
+      <th><b>1.1.10</b></th>
+      <th><b>master</b></th>
+      <th>1.1.10</th>
+      <th>Oxygen 3a</th>
     </tr>
-    <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>
 </table>  
+</ul>
 
 ____  
 
