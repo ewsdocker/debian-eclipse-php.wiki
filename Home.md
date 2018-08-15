@@ -1,6 +1,6 @@
-### ewsdocker/debian-eclipse-php
+### ewsdocker/debian-eclipse-php:9.5.1
 
-**Eclipse PDT (Php Development) with Php 5.6 in a Debian image.**  
+**Eclipse Oxygen/Photon PDT (Php Development) with Php 5.6 in a Debian 9.5 image.**  
 
 Now with support for
 + **Eclipse Photon R** 
