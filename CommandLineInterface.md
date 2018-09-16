@@ -14,9 +14,9 @@ To do this,
 
     docker exec -it debian-eclipse-php-"version"-"branch" /bin/bash  
 
-For example, to connect to the container named <b>debian-eclipse-php-9.5.2-photon</b>, the command would be  
+For example, to connect to the container named <b>debian-eclipse-php-9.5.3-photon</b>, the command would be  
 
-    docker exec -it debian-eclipse-php-9.5.2-photon /bin/bash
+    docker exec -it debian-eclipse-php-9.5.3-photon /bin/bash
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.</li>  
   <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which may have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).</li>  

@@ -10,29 +10,29 @@ The following scripts will download the the selected **ewsdocker/debian-eclipse-
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-eclipse-php:9.5.2-photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.5.3-photon</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.2-photon:/root \
-               --name=debian-eclipse-php-9.5.2-photon \
-           ewsdocker/debian-eclipse-php:9.5.2-photon lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.3-photon:/root \
+               --name=debian-eclipse-php-9.5.3-photon \
+           ewsdocker/debian-eclipse-php:9.5.3-photon lms-setup  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-php:9.5.2-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.5.3-oxygen</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.2-oxygen:/root \
-               --name=debian-eclipse-php-9.5.2-oxygen \
-           ewsdocker/debian-eclipse-php:9.5.2-oxygen lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.3-oxygen:/root \
+               --name=debian-eclipse-php-9.5.3-oxygen \
+           ewsdocker/debian-eclipse-php:9.5.3-oxygen lms-setup  
 
   </dd>
  </dt>
@@ -76,8 +76,8 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;<br>&nbsp;</td>
-   <td>~/.config/docker/debian-eclipse-php-9.5.2-photon or<br>
-       ~/.config/docker/debian-eclipse-php-9.5.2-oxygen or<br>
+   <td>~/.config/docker/debian-eclipse-php-9.5.3-photon or<br>
+       ~/.config/docker/debian-eclipse-php-9.5.3-oxygen or<br>
        ~/.config/docker/debian-eclipse-php-1.1.10</td>
   </tr>
  </tbody>
@@ -118,7 +118,7 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-eclipse-php:9.5.2-photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.5.3-photon</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -127,13 +127,13 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.2-photon:/root \
-               --name=debian-eclipse-php-9.5.2-photon \
-          ewsdocker/debian-eclipse-php:9.5.2-photon  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.3-photon:/root \
+               --name=debian-eclipse-php-9.5.3-photon \
+          ewsdocker/debian-eclipse-php:9.5.3-photon  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-php:9.5.2-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.5.3-oxygen</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -142,9 +142,9 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.2-oxygen:/root \
-               --name=debian-eclipse-php-9.5.2-oxygen \
-           ewsdocker/debian-eclipse-php:9.5.2-oxygen  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.3-oxygen:/root \
+               --name=debian-eclipse-php-9.5.3-oxygen \
+           ewsdocker/debian-eclipse-php:9.5.3-oxygen  
 
   </dd>
  </dt>
