@@ -15,72 +15,105 @@ The following table shows the relationship between the **Git Branch** name, **Gi
   <tbody>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>edge-photon</th>
+      <th>latest</th>
       <th><b>photon</b></th>
       <th>9.5.4</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th>9.5.3-photon</th>
-      <th><b>photon</b></th>
-      <th>9.5.3</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th><b>9.5.2-photon</b></th>
-      <th><b>photon</b></th>
-      <th>9.5.2</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th><b>photon-9.5.1</b></th>
-      <th><b>photon</b></th>
-      <th>9.5.1</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th><b>photon-9.5.0</b></th>
-      <th><b>photon</b></th>
-      <th>9.5.0</th>
       <th>Photon R</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th><b>edge-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.4</th>
-      <th>Oxygen 3a</th>
+      <th>9.5.4-photon</th>
+      <td><center><b>photon</b></center></td>
+      <td><center><b>9.5.4</b></center></td>
+      <td><center><b>Photon R</b></center></td>
     </tr>
     <tr>
-      <th><b>9.5.3-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.3</th>
-      <th>Oxygen 3a</th>
+      <th>9.5.4-oxygen</th>
+      <td><center><b>oxygen</b></center></td>
+      <td><center><b>9.5.4</b></center></td>
+      <td><center><b>Oxygen 3a</b></center></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><center>edge-photon</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>Photon R</center></td>
     </tr>
     <tr>
-      <th><b>9.5.2-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.2</th>
-      <th>Oxygen 3a</th>
+      <td><center>edge-oxygen</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>Oxygen 3a</center></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><center>9.5.4-photon</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.4</center></td>
+      <td><center>Photon R</center></td>
     </tr>
     <tr>
-      <th><b>oxygen-9.5.1</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.1</th>
-      <th>Oxygen 3a</th>
+      <td><center>9.5.3-photon</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.3</center></td>
+      <td><center>Photon R</center></td>
     </tr>
     <tr>
-      <th><b>oxygen-9.5.0</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.0</th>
-      <th>Oxygen 3a</th>
+      <td><center>9.5.2-photon</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.2</center></td>
+      <td><center>Photon R</center></td>
+    </tr>
+    <tr>
+      <td><center>photon-9.5.1</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.1</center></td>
+      <td><center>Photon R</center></td>
+    </tr>
+    <tr>
+      <td><center>photon-9.5.0</center></td>
+      <td><center>photon</center></td>
+      <td><center>9.5.0</center></td>
+      <td><center>Photon R</center></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><center>9.5.4-oxygen</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.4</center></td>
+      <td><center>Oxygen 3a</center></td>
+    </tr>
+    <tr>
+      <td><center>9.5.3-oxygen</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.3</center></td>
+      <td><center>Oxygen 3a</center></td>
+    </tr>
+    <tr>
+      <td><center>9.5.2-oxygen</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.2</center></td>
+      <td><center>Oxygen 3a</center></td>
+    </tr>
+    <tr>
+      <td><center>oxygen-9.5.1</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.1</center></td>
+      <td><center>Oxygen 3a</center></td>
+    </tr>
+    <tr>
+      <td><center>oxygen-9.5.0</center></td>
+      <td><center>oxygen</center></td>
+      <td><center>9.5.0</center></td>
+      <td><center>Oxygen 3a</center></td>
     </tr>
     <tr><th colspan=4>&nbsp;</th></tr>
     <tr>
-      <th><b>1.1.10</b></th>
-      <th><b>master</b></th>
-      <th>1.1.10</th>
-      <th>Oxygen 3a</th>
+      <td><center>1.1.10</center></td>
+      <td><center>master</center></td>
+      <td><center>1.1.10</center></td>
+      <td><center>Oxygen 3a</center></td>
     </tr>
   </tbody>
 </table>  

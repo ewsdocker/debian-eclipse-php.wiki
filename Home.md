@@ -1,4 +1,4 @@
-### ewsdocker/debian-eclipse-php:9.5.3
+### ewsdocker/debian-eclipse-php:9.5.4
 
 **Eclipse Oxygen/Photon PDT (Php Development) with Php 5.6 in a Debian 9.5 image.**  
 
@@ -58,42 +58,38 @@ ____
   <tbody>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>edge-photon</th>
+      <th>latest</th>
       <th>photon</th>
       <th>9.5.4</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th>9.5.3-photon</th>
-      <th>photon</th>
-      <th>9.5.3</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th><b>9.5.2-photon</b></th>
-      <th><b>photon</b></th>
-      <th>9.5.2</th>
       <th>Photon R</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th><b>edge-oxygen</b></th>
+      <th>9.5.4-photon</th>
+      <th>photon</th>
+      <th>9.5.4</th>
+      <th>Photon R</th>
+    </tr>
+    <tr>
+      <th><b>9.5.4-oxygen</b></th>
       <th><b>oxygen</b></th>
       <th>9.5.4</th>
       <th>Oxygen 3a</th>
     </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th><b>9.5.3-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.3</th>
-      <th>Oxygen 3a</th>
+      <th>edge-photon</th>
+      <th>photon</th>
+      <th>9.5.5</th>
+      <th>Photon R</th>
     </tr>
     <tr>
-      <th><b>9.5.2-oxygen</b></th>
+      <th><b>edge-oxygen</b></th>
       <th><b>oxygen</b></th>
-      <th>9.5.2</th>
+      <th>9.5.5</th>
       <th>Oxygen 3a</th>
     </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
