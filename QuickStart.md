@@ -34,6 +34,7 @@ The <i>default</i> values will install all directories and contents in the <b>do
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
+               -e LMSBUILD_VERSION="9.5.4" \
                -v ${HOME}/.config/docker:/conf \
                -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4:/root \
                --name=debian-eclipse-php-9.5.4 \
@@ -116,8 +117,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   <tr>
    <td>/root<br>&nbsp;<br>&nbsp;</td>
    <td>~/.config/docker/debian-eclipse-php-9.5.4-photon or<br>
-       ~/.config/docker/debian-eclipse-php-9.5.4-oxygen or<br>
-       ~/.config/docker/debian-eclipse-php-1.1.10</td>
+       ~/.config/docker/debian-eclipse-php-9.5.4-oxygen</td>
   </tr>
  </tbody>
 </table>
@@ -142,7 +142,7 @@ The following table shows the setting of container value(s):
 
 ____  
 
-**Running the installed scripts**
+### Running the installed scripts
 
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 <ol>
@@ -153,8 +153,7 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-**Executable scripts**  
-
+#### Photon
 
 <dl>
  <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
@@ -172,6 +171,11 @@ ____
 
   </dd>
  </dt>
+</dl>
+
+#### Oxygen  
+
+<dl>
  <dt>ewsdocker/debian-eclipse-php:9.5.4-oxygen</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
