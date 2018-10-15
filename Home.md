@@ -75,6 +75,12 @@ ____
       <th>9.5.4</th>
       <th>Photon R</th>
     </tr>
+    <tr>
+      <th>edge</th>
+      <th>photon</th>
+      <th>9.5.5</th>
+      <th>Photon R</th>
+    </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th><b>9.5.4-oxygen</b></th>

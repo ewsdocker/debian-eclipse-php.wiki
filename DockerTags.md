@@ -20,38 +20,37 @@ The following table shows the relationship between the **Git Branch** name, **Gi
       <th>9.5.4</th>
       <th>Photon R</th>
     </tr>
+    <tr>
+      <th>9.5.4</th>
+      <td><center><b>photon</b></center></td>
+      <td><center><b>9.5.4</b></center></td>
+      <td><center><b>Photon R</b></center></td>
+    </tr>
+    <tr>
+      <td><center><b>edge</b></center></td>
+      <td><center><b>photon</b></center></td>
+      <td><center><b>9.5.5</b></center></td>
+      <td><center><b>Photon R</b></center></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><center><b>edge-photon</b></center></td>
+      <td><center><b>photon</b></center></td>
+      <td><center><b>9.5.5</b></center></td>
+      <td><center><b>Photon R</b></center></td>
+    </tr>
+    <tr>
+      <td><center><b>edge-oxygen</b></center></td>
+      <td><center><b>oxygen</b></center></td>
+      <td><center><b>9.5.5</b></center></td>
+      <td><center><b>Oxygen 3a</b></center></td>
+    </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>9.5.4-photon</th>
       <td><center><b>photon</b></center></td>
       <td><center><b>9.5.4</b></center></td>
       <td><center><b>Photon R</b></center></td>
-    </tr>
-    <tr>
-      <th>9.5.4-oxygen</th>
-      <td><center><b>oxygen</b></center></td>
-      <td><center><b>9.5.4</b></center></td>
-      <td><center><b>Oxygen 3a</b></center></td>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <td><center>edge-photon</center></td>
-      <td><center>photon</center></td>
-      <td><center>9.5.5</center></td>
-      <td><center>Photon R</center></td>
-    </tr>
-    <tr>
-      <td><center>edge-oxygen</center></td>
-      <td><center>oxygen</center></td>
-      <td><center>9.5.5</center></td>
-      <td><center>Oxygen 3a</center></td>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <td><center>9.5.4-photon</center></td>
-      <td><center>photon</center></td>
-      <td><center>9.5.4</center></td>
-      <td><center>Photon R</center></td>
     </tr>
     <tr>
       <td><center>9.5.3-photon</center></td>
@@ -79,10 +78,10 @@ The following table shows the relationship between the **Git Branch** name, **Gi
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><center>9.5.4-oxygen</center></td>
-      <td><center>oxygen</center></td>
-      <td><center>9.5.4</center></td>
-      <td><center>Oxygen 3a</center></td>
+      <th>9.5.4-oxygen</th>
+      <td><center><b>oxygen</b></center></td>
+      <td><center><b>9.5.4</b></center></td>
+      <td><center><b>Oxygen 3a</b></center></td>
     </tr>
     <tr>
       <td><center>9.5.3-oxygen</center></td>

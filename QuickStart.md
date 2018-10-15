@@ -3,13 +3,45 @@
 The information on this page has been designed to get the **ewsdocker/debian-eclipse-php** container built as quickly as possible.  
 
 ____  
-**Installing ewsdocker/debian-eclipse-php**  
+
+### Installing ewsdocker/debian-eclipse-php  
 
 The following scripts will download the selected **ewsdocker/debian-eclipse-php** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
+#### Photon  
+
 <dl>
+ <dt>ewsdocker/debian-eclipse-php:latest</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -e LMSBUILD_VERSION="latest" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-latest:/root \
+               --name=debian-eclipse-php-latest \
+           ewsdocker/debian-eclipse-php lms-setup  
+
+  </dd>
+ </dt>
+
+ <dt>ewsdocker/debian-eclipse-php:9.5.4</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4:/root \
+               --name=debian-eclipse-php-9.5.4 \
+           ewsdocker/debian-eclipse-php:9.5.4 lms-setup  
+
+  </dd>
+ </dt>
+
  <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
   
     docker run --rm \
@@ -23,6 +55,25 @@ The <i>default</i> values will install all directories and contents in the <b>do
 
   </dd>
  </dt>
+</dl>
+
+#### Oxygen  
+
+<dl>
+ <dt>ewsdocker/debian-eclipse-php:oxygen</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-oxygen:/root \
+               --name=debian-eclipse-php-oxygen \
+           ewsdocker/debian-eclipse-php:oxygen lms-setup  
+
+  </dd>
+ </dt>
+
  <dt>ewsdocker/debian-eclipse-php:9.5.4-oxygen</dt><dd>
   
     docker run --rm \
@@ -36,19 +87,7 @@ The <i>default</i> values will install all directories and contents in the <b>do
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-php:1.1.10</dt><dd>
-  
-    docker run --rm \
-               -v ${HOME}/bin:/userbin \
-               -v ${HOME}/.local:/usrlocal \
-               -e LMS_BASE="${HOME}/.local" \
-               -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-1.1.10:/root \
-               --name=debian-eclipse-php-1.1.10 \
-           ewsdocker/debian-eclipse-php:1.1.10 lms-setup  
 
-  </dd>
- </dt>
 </dl>
 
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
