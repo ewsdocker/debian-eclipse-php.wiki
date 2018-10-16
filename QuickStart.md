@@ -12,19 +12,74 @@ Version notes are available on the [ewsdocker wiki](https://github.com/ewsdocker
 ____  
 
 ### About the versions.  
-#### Eclipse IDE Photon  
 
-**latest**  
-- Alias for **9.5.4-photon**.  
-- The **latest** tag can be dropped when refering to the container (e.g. **docker pull**, **docker run**, etc.).  
+<table border=1>  
+  <thead>  
+    <tr>  
+      <th colspan="2">Eclipse IDE Photon</th>  
+    </tr>  
+  </thead>  
+  <tbody>  
+    <tr>  
+      <th>&nbsp;9.5.4-photon&nbsp;</th>
+      <td>
+        <ul>
+          <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Photon</b> version.</li>
+        </ul>
+      </td>  
+    </tr>  
+    <tr>  
+      <th>&nbsp;9.5.4&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.4-photon</b>.</li>
+        </ul>
+      </td>  
+    </tr>  
+    <tr>  
+      <th>&nbsp;photon&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.4-photon</b>.</li>
+        </ul>
+      </td>  
+    </tr>  
+    <tr>  
+      <th>&nbsp;latest&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.4-photon</b>.</li>
+          <li>The <b>latest</b> tag can be dropped when refering to the container<br>(e.g. - <b>docker pull</b>, <b>docker run</b>, etc.).</li>  
+        </ul>
+      </td>  
+    </tr>  
+  </tbody>  
+</table>  
 
-#### Eclipse IDE Oxygen  
+<hr>
 
-**oxygen**  
-- Alias for **9.5.4-oxygen**  
-
-**9.5.4-oxygen**  
-- base **debian-eclipse-php** version for the **Eclipse IDE Oxygen** version.  
+<table border=1>  
+  <thead>  
+    <tr>  
+      <th colspan="2">Eclipse IDE Oxygen</th>  
+    </tr>  
+  </thead>  
+  <tbody>  
+    <tr>  
+      <th>&nbsp;9.5.4-oxygen&nbsp;</th>
+      <td>
+        <ul>
+          <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Oxygen</b> version.</li>
+        </ul>
+      </td>  
+    </tr>  
+    <tr>  
+      <th>&nbsp;oxygen&nbsp;</th>
+      <td>
+        <ul>
+          <li>Alias for <b>9.5.4-oxygen</b>.</li>
+        </ul>
+      </td>  
+    </tr>  
+  </tbody>  
+</table>  
 
 ____  
 
