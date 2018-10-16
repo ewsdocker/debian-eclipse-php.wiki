@@ -13,15 +13,12 @@ ____
 
 ### About the versions.  
 
+**Eclipse IDE Photon**  
+
 <table border=1>  
-  <thead>  
-    <tr>  
-      <th colspan="2">Eclipse IDE Photon</th>  
-    </tr>  
-  </thead>  
   <tbody>  
     <tr>  
-      <th>&nbsp;9.5.4-photon&nbsp;</th>
+      <th width="20%">&nbsp;9.5.4-photon&nbsp;</th>
       <td>
         <ul>
           <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Photon</b> version.</li>
@@ -50,20 +47,32 @@ ____
         </ul>
       </td>  
     </tr>  
+    <tr>  
+      <th>&nbsp;edge-photon&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.5-photon</b>.</li>
+          <li>The <b>edge-photon</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.5.5 version.</li>  
+        </ul>
+      </td>  
+    </tr>  
+    <tr>  
+      <th>&nbsp;edge&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.5-photon</b>.</li>
+          <li>The <b>edge</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.5.5 version.</li>  
+        </ul>
+      </td>  
+    </tr>  
   </tbody>  
 </table>  
+<br>  
 
-<hr>
+**Eclipse IDE Oxygen**  
 
 <table border=1>  
-  <thead>  
-    <tr>  
-      <th colspan="2">Eclipse IDE Oxygen</th>  
-    </tr>  
-  </thead>  
   <tbody>  
     <tr>  
-      <th>&nbsp;9.5.4-oxygen&nbsp;</th>
+      <th width="20%">&nbsp;9.5.4-oxygen&nbsp;</th>
       <td>
         <ul>
           <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Oxygen</b> version.</li>
@@ -78,13 +87,17 @@ ____
         </ul>
       </td>  
     </tr>  
+    <tr>  
+      <th>&nbsp;edge-oxygen&nbsp;</th>
+      <td><ul>
+          <li>Alias for <b>9.5.5-oxygen</b>.</li>
+          <li>The <b>Docker</b> <i>edge-oxygen</i> tag is the same as the <b>GitHub</b> <i>Oxygen</i> branch, <i>9.5.5 <b>development</b></i> tag.</li>  
+        </ul>
+      </td>  
+    </tr>  
   </tbody>  
 </table>  
-
-____  
-
-### What's in this version?  
-Version notes are available on the **ewsdocker** wiki at [notes-debian-eclipse-php](https://github.com/ewsdocker/ewsdocker.github.io/wiki/notes-debian-eclipse-php).  
+<br>  
 
 ____  
 
