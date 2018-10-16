@@ -1,6 +1,30 @@
-### Quick Start
+## Quick Start
 
 The information on this page has been designed to get the **ewsdocker/debian-eclipse-php** container built as quickly as possible.  
+
+Support is provided for **Eclipse IDE Photon** and **Eclipse IDE Oxygen** with [PHP Development Tools (PDT)](https://www.eclipse.org/pdt/) in a <b>Docker</b> container.
+
+____  
+
+### What's new or changed in this version?  
+Version notes are available on the [ewsdocker wiki](https://github.com/ewsdocker/ewsdocker.github.io/wiki) at [notes-debian-eclipse-php](https://github.com/ewsdocker/ewsdocker.github.io/wiki/notes-debian-eclipse-php).  
+
+____  
+
+### About the versions.  
+#### Eclipse IDE Photon  
+
+**latest**  
+- Alias for **9.5.4-photon**.  
+- The **latest** tag can be dropped when refering to the container (e.g. **docker pull**, **docker run**, etc.).  
+
+#### Eclipse IDE Oxygen  
+
+**oxygen**  
+- Alias for **9.5.4-oxygen**  
+
+**9.5.4-oxygen**  
+- base **debian-eclipse-php** version for the **Eclipse IDE Oxygen** version.  
 
 ____  
 
@@ -9,6 +33,8 @@ ____
 The following scripts will download the selected **ewsdocker/debian-eclipse-php** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
+
+Select the version to be installed from the examples below, copy and paste to the **Docker** _host_ console, and the desired version will be downloaded and automatically installed.
 
 #### Photon  
 
@@ -24,6 +50,21 @@ The <i>default</i> values will install all directories and contents in the <b>do
                -v ${HOME}/.config/docker/debian-eclipse-php-latest:/root \
                --name=debian-eclipse-php-latest \
            ewsdocker/debian-eclipse-php lms-setup  
+
+  </dd>
+ </dt>
+
+ <dt>ewsdocker/debian-eclipse-php:photon</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -e LMSBUILD_VERSION="photon" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-php-photon:/root \
+               --name=debian-eclipse-php-photon \
+           ewsdocker/debian-eclipse-php:photon lms-setup  
 
   </dd>
  </dt>
@@ -67,6 +108,7 @@ The <i>default</i> values will install all directories and contents in the <b>do
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
+               -e LMSBUILD_VERSION="oxygen" \
                -v ${HOME}/.config/docker:/conf \
                -v ${HOME}/.config/docker/debian-eclipse-php-oxygen:/root \
                --name=debian-eclipse-php-oxygen \
@@ -156,6 +198,38 @@ ____
 #### Photon
 
 <dl>
+ <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
+               --name=debian-eclipse-php-9.5.4-photon \
+          ewsdocker/debian-eclipse-php:9.5.4-photon  
+
+  </dd>
+ </dt>
+
+ <dt>ewsdocker/debian-eclipse-php:9.5.4</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
+               --name=debian-eclipse-php-9.5.4-photon \
+          ewsdocker/debian-eclipse-php:9.5.4-photon  
+
+  </dd>
+ </dt>
+
  <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
