@@ -4,6 +4,11 @@ The information on this page has been designed to get the **ewsdocker/debian-ecl
 
 ____  
 
+### What's in this version?  
+Version notes are available on the **ewsdocker** wiki at [notes-debian-eclipse-php](https://github.com/ewsdocker/ewsdocker.github.io/wiki/notes-debian-eclipse-php).  
+
+____  
+
 ### Installing ewsdocker/debian-eclipse-php  
 
 The following scripts will download the selected **ewsdocker/debian-eclipse-php** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
