@@ -357,7 +357,7 @@ Be aware that any **Docker host directory** or **Docker volume** can be mapped t
 If a listed **Docker container** volume is not provided, it will default to an internal **Docker container** directory, and will not be persisted between <b>docker run</b> commands.  
 
 <ul>
-<table>
+<table border=1>
  <tbody>
   <tr>
     <td><b>/workspace</b></td>
