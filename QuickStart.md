@@ -209,7 +209,7 @@ Select the version to be installed from the examples below, copy and paste to th
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
 <ul>
-<table>
+<table border=1>
  <thead>
   <tr>
    <th>Container Volume</th>
@@ -218,19 +218,19 @@ Assuming the values shown above, the following table shows the mapping of the <i
  </thead>
  <tbody>
   <tr>
-   <td>/userbin</td>
+   <th>/userbin</th>
    <td>~/bin</td>
   </tr>
   <tr>
-   <td>/usrlocal</td>
+   <th>/usrlocal</th>
    <td>~/.local</td>
   </tr>
   <tr>
-   <td>/conf</td>
+   <th>/conf</th>
    <td>~/.config/docker</td>
   </tr>
   <tr>
-   <td>/root<br>&nbsp;<br>&nbsp;</td>
+   <th>/root<br>&nbsp;<br>&nbsp;</th>
    <td>~/.config/docker/debian-eclipse-php-9.5.4-photon or<br>
        ~/.config/docker/debian-eclipse-php-9.5.4-oxygen</td>
   </tr>
@@ -239,7 +239,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
 </ul>
 The following table shows the setting of container value(s):  
 <ul>
-<table>
+<table border=1>
  <thead>
   <tr>
    <th>Container Variable</th>
@@ -248,8 +248,12 @@ The following table shows the setting of container value(s):
  </thead>
  <tbody>
   <tr>
-   <td>LMS_BASE</td>
+   <th>&nbsp;LMS_BASE&nbsp;</th>
    <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+  </tr>
+  <tr>
+   <th>&nbsp;LMSBUILD_VERSION&nbsp;</th>
+   <td>set to the <b>tag</b> (i.e. - version) for custom tag names</td>
   </tr>
  </tbody>
 </table>
