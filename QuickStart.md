@@ -253,7 +253,8 @@ The following table shows the setting of container value(s):
   </tr>
   <tr>
    <th>&nbsp;LMSBUILD_VERSION&nbsp;</th>
-   <td>set to the <b>tag</b> (i.e. - version) for custom tag names</td>
+   <td>OPTIONAL<br>
+   set to the <b>tag</b> (i.e. - version) for custom tag names</td>
   </tr>
  </tbody>
 </table>
