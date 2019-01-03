@@ -1,14 +1,12 @@
-### ewsdocker/debian-eclipse-php:9.5.4
-
+### ewsdocker/debian-eclipse-php:9.6.0
 **Eclipse Oxygen/Photon PDT (Php Development) with Php 5.6 in a Debian 9.5 image.**  
 
 Now with support for
 + **Eclipse Photon R** 
 + **Eclipse Oxygen 3a**  
 
-____  
 
-<table>
+<table border=1>
   <tr>
     <th colspan="3">NOTE</th>
   </tr>
@@ -19,8 +17,65 @@ ____
   </tr>
 </table>  
 
-____  
+**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !  
 
+____  
+**Current Release Versions.** 
+ 
+<ul>
+<table border=1>
+  <thead>
+    <tr>
+      <th>&nbsp;Docker Tag&nbsp;</th>
+      <th>&nbsp;Git Branch&nbsp;</th>
+      <th>&nbsp;Git Tag&nbsp;</th>
+      <th>&nbsp;Eclipse IDE&nbsp;</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><th colspan=4><br>Eclipse Photon IDE<br><br></th></tr>
+    <tr>
+      <th>latest</th>
+      <th>photon</th>
+      <th>9.6.0</th>
+      <th>Photon R</th>
+    </tr>
+    <tr>
+      <th>9.6.0</th>
+      <th>photon</th>
+      <th>9.6.0</th>
+      <th>Photon R</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>edge</th>
+      <th>photon</th>
+      <th>9.6.0</th>
+      <th>Photon R</th>
+    </tr>
+    <tr><th colspan=4><br>Eclipse Oxygen IDE<br><br></th></tr>
+    <tr>
+      <th>&nbsp;<b>9.6.0-oxygen</b>&nbsp;</th>
+      <th><b>oxygen</b></th>
+      <th>9.6.0-oxygen</th>
+      <th>Oxygen 3a</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th><b>edge-oxygen</b></th>
+      <th><b>oxygen</b></th>
+      <th>9.6.0-oxygen</th>
+      <th>Oxygen 3a</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+  </tbody>
+</table>  
+</ul>  
+
+____  
+**Find out more about Docker Tags on the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) Wiki page** !
+
+____  
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !
 ____  
 **About the size of the image**  
@@ -39,77 +94,4 @@ Most of the <b>ewsdocker</b> desktop application images are based on the latest 
 Obviously, these <b>Docker</b> images tend to be rather large compared to most <b>Docker</b> images. It may take a bit longer to download, but the convenience of having the application in a <b>docker image</b> is worth the small, (usually) one time investment in download time.
 
 ____  
-
-**Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-php** !  
-
-____  
-**Current Release Versions.** 
- 
-<ul>
-<table border=1>
-  <thead>
-    <tr>
-      <th>Docker Tag</th>
-      <th>Git Branch</th>
-      <th>Git Tag</th>
-      <th>Eclipse IDE</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <th>latest</th>
-      <th>photon</th>
-      <th>9.5.4</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th>9.5.4</th>
-      <th>photon</th>
-      <th>9.5.4</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th>9.5.4-photon</th>
-      <th>photon</th>
-      <th>9.5.4</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th>edge</th>
-      <th>photon</th>
-      <th>9.5.5</th>
-      <th>Photon R</th>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <th><b>9.5.4-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.4</th>
-      <th>Oxygen 3a</th>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <th>edge-photon</th>
-      <th>photon</th>
-      <th>9.5.5</th>
-      <th>Photon R</th>
-    </tr>
-    <tr>
-      <th><b>edge-oxygen</b></th>
-      <th><b>oxygen</b></th>
-      <th>9.5.5</th>
-      <th>Oxygen 3a</th>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-  </tbody>
-</table>  
-</ul>  
-
-____  
-
-**Find out more about Docker Tags on the [Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags) Wiki page** !
-
-____  
-
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  

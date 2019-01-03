@@ -18,7 +18,7 @@ ____
 <table border=1>  
   <tbody>  
     <tr>  
-      <th width="20%">&nbsp;9.5.4-photon&nbsp;</th>
+      <th width="20%">&nbsp;9.6.0-photon&nbsp;</th>
       <td>
         <ul>
           <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Photon</b> version.</li>
@@ -26,23 +26,23 @@ ____
       </td>  
     </tr>  
     <tr>  
-      <th>&nbsp;9.5.4&nbsp;</th>
+      <th>&nbsp;9.6.0&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.4-photon</b>.</li>
+          <li>Alias for <b>9.6.0-photon</b>.</li>
         </ul>
       </td>  
     </tr>  
     <tr>  
       <th>&nbsp;photon&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.4-photon</b>.</li>
+          <li>Alias for <b>9.6.0-photon</b>.</li>
         </ul>
       </td>  
     </tr>  
     <tr>  
       <th>&nbsp;latest&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.4-photon</b>.</li>
+          <li>Alias for <b>9.6.0-photon</b>.</li>
           <li>The <b>latest</b> tag can be dropped when refering to the container<br>(e.g. - <b>docker pull</b>, <b>docker run</b>, etc.).</li>  
         </ul>
       </td>  
@@ -50,16 +50,16 @@ ____
     <tr>  
       <th>&nbsp;edge-photon&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.5-photon</b>.</li>
-          <li>The <b>edge-photon</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.5.5 version.</li>  
+          <li>Alias for <b>9.6.0-photon</b>.</li>
+          <li>The <b>edge-photon</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.6.0 version.</li>  
         </ul>
       </td>  
     </tr>  
     <tr>  
       <th>&nbsp;edge&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.5-photon</b>.</li>
-          <li>The <b>edge</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.5.5 version.</li>  
+          <li>Alias for <b>9.6.0-photon</b>.</li>
+          <li>The <b>edge</b> tag is the <b>Docker</b> version for the <b>GitHub</b> 9.6.0 version.</li>  
         </ul>
       </td>  
     </tr>  
@@ -72,7 +72,7 @@ ____
 <table border=1>  
   <tbody>  
     <tr>  
-      <th width="20%">&nbsp;9.5.4-oxygen&nbsp;</th>
+      <th width="20%">&nbsp;9.6.0-oxygen&nbsp;</th>
       <td>
         <ul>
           <li>base <b>debian-eclipse-php</b> version for the <b>Eclipse IDE Oxygen</b> version.</li>
@@ -83,15 +83,15 @@ ____
       <th>&nbsp;oxygen&nbsp;</th>
       <td>
         <ul>
-          <li>Alias for <b>9.5.4-oxygen</b>.</li>
+          <li>Alias for <b>9.6.0-oxygen</b>.</li>
         </ul>
       </td>  
     </tr>  
     <tr>  
       <th>&nbsp;edge-oxygen&nbsp;</th>
       <td><ul>
-          <li>Alias for <b>9.5.5-oxygen</b>.</li>
-          <li>The <b>Docker</b> <i>edge-oxygen</i> tag is the same as the <b>GitHub</b> <i>Oxygen</i> branch, <i>9.5.5 <b>development</b></i> tag.</li>  
+          <li>Alias for <b>9.6.0-oxygen</b>.</li>
+          <li>The <b>Docker</b> <i>edge-oxygen</i> tag is the same as the <b>GitHub</b> <i>Oxygen</i> branch, <i>9.6.0 <b>development</b></i> tag.</li>  
         </ul>
       </td>  
     </tr>  
@@ -127,79 +127,36 @@ Select the version to be installed from the examples below, copy and paste to th
   </dd>
  </dt>
 
- <dt>ewsdocker/debian-eclipse-php:photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.6.0</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
-               -e LMSBUILD_VERSION="photon" \
+               -e LMSBUILD_VERSION="9.6.0" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-photon:/root \
-               --name=debian-eclipse-php-photon \
-           ewsdocker/debian-eclipse-php:photon lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.6.0:/root \
+               --name=debian-eclipse-php-9.6.0 \
+           ewsdocker/debian-eclipse-php:9.6.0 lms-setup  
 
   </dd>
  </dt>
 
- <dt>ewsdocker/debian-eclipse-php:9.5.4</dt><dd>
-  
-    docker run --rm \
-               -v ${HOME}/bin:/userbin \
-               -v ${HOME}/.local:/usrlocal \
-               -e LMS_BASE="${HOME}/.local" \
-               -e LMSBUILD_VERSION="9.5.4" \
-               -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4:/root \
-               --name=debian-eclipse-php-9.5.4 \
-           ewsdocker/debian-eclipse-php:9.5.4 lms-setup  
-
-  </dd>
- </dt>
-
- <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
-  
-    docker run --rm \
-               -v ${HOME}/bin:/userbin \
-               -v ${HOME}/.local:/usrlocal \
-               -e LMS_BASE="${HOME}/.local" \
-               -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
-               --name=debian-eclipse-php-9.5.4-photon \
-           ewsdocker/debian-eclipse-php:9.5.4-photon lms-setup  
-
-  </dd>
- </dt>
 </dl>
 
 #### Oxygen  
 
 <dl>
- <dt>ewsdocker/debian-eclipse-php:oxygen</dt><dd>
-  
-    docker run --rm \
-               -v ${HOME}/bin:/userbin \
-               -v ${HOME}/.local:/usrlocal \
-               -e LMS_BASE="${HOME}/.local" \
-               -e LMSBUILD_VERSION="oxygen" \
-               -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-oxygen:/root \
-               --name=debian-eclipse-php-oxygen \
-           ewsdocker/debian-eclipse-php:oxygen lms-setup  
-
-  </dd>
- </dt>
-
- <dt>ewsdocker/debian-eclipse-php:9.5.4-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.6.0-oxygen</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-oxygen:/root \
-               --name=debian-eclipse-php-9.5.4-oxygen \
-           ewsdocker/debian-eclipse-php:9.5.4-oxygen lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.6.0-oxygen:/root \
+               --name=debian-eclipse-php-9.6.0-oxygen \
+           ewsdocker/debian-eclipse-php:9.6.0-oxygen lms-setup  
 
   </dd>
  </dt>
@@ -231,8 +188,8 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>/root<br>&nbsp;<br>&nbsp;</th>
-   <td>~/.config/docker/debian-eclipse-php-9.5.4-photon or<br>
-       ~/.config/docker/debian-eclipse-php-9.5.4-oxygen</td>
+   <td>~/.config/docker/debian-eclipse-php-9.6.0-photon or<br>
+       ~/.config/docker/debian-eclipse-php-9.6.0-oxygen</td>
   </tr>
  </tbody>
 </table>
@@ -276,7 +233,7 @@ ____
 #### Photon
 
 <dl>
- <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:latest</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -285,14 +242,14 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
-               --name=debian-eclipse-php-9.5.4-photon \
-          ewsdocker/debian-eclipse-php:9.5.4-photon  
+               -v ${HOME}/.config/docker/debian-eclipse-php-latest:/root \
+               --name=debian-eclipse-php-latest \
+          ewsdocker/debian-eclipse-php  
 
   </dd>
  </dt>
 
- <dt>ewsdocker/debian-eclipse-php:9.5.4</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.6.0</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -301,34 +258,19 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
-               --name=debian-eclipse-php-9.5.4-photon \
-          ewsdocker/debian-eclipse-php:9.5.4-photon  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.6.0-photon:/root \
+               --name=debian-eclipse-php-9.6.0-photon \
+          ewsdocker/debian-eclipse-php:9.6.0-photon  
 
   </dd>
  </dt>
 
- <dt>ewsdocker/debian-eclipse-php:9.5.4-photon</dt><dd>
-  
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/source:/source \
-               -v ${HOME}/workspace:/workspace \
-               -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-photon:/root \
-               --name=debian-eclipse-php-9.5.4-photon \
-          ewsdocker/debian-eclipse-php:9.5.4-photon  
-
-  </dd>
- </dt>
 </dl>
 
 #### Oxygen  
 
 <dl>
- <dt>ewsdocker/debian-eclipse-php:9.5.4-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-php:9.6.0-oxygen</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -337,9 +279,9 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-php-9.5.4-oxygen:/root \
-               --name=debian-eclipse-php-9.5.4-oxygen \
-           ewsdocker/debian-eclipse-php:9.5.4-oxygen  
+               -v ${HOME}/.config/docker/debian-eclipse-php-9.6.0-oxygen:/root \
+               --name=debian-eclipse-php-9.6.0-oxygen \
+           ewsdocker/debian-eclipse-php:9.6.0-oxygen  
 
   </dd>
  </dt>
